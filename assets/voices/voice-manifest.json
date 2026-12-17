@@ -1,0 +1,1078 @@
+{
+  "slice": "audition_v1",
+  "clips": {
+    "prologue_1": {
+      "file": "./assets/voices/prologue_1.mp3",
+      "characterName": "Ouldeon",
+      "group": "prologue",
+      "hash": "0c4bab7ec7fc",
+      "bytes": 68013,
+      "sourceId": "52c95ce9-a522-46ca-b809-8896765ac1c8"
+    },
+    "prologue_2": {
+      "file": "./assets/voices/prologue_2.mp3",
+      "characterName": "Ouldeon",
+      "group": "prologue",
+      "hash": "ce40af676996",
+      "bytes": 64557,
+      "sourceId": "8b3aa969-9615-4ba5-a9e9-de8424f108c8"
+    },
+    "prologue_3": {
+      "file": "./assets/voices/prologue_3.mp3",
+      "characterName": "Ouldeon",
+      "group": "prologue",
+      "hash": "f95896be91c4",
+      "bytes": 68013,
+      "sourceId": "a5f1e3d2-0617-4941-ab54-b91595288b05"
+    },
+    "prologue_4": {
+      "file": "./assets/voices/prologue_4.mp3",
+      "characterName": "Ouldeon",
+      "group": "prologue",
+      "hash": "98d0755cb89d",
+      "bytes": 44973,
+      "sourceId": "fe71a9e8-7b75-412a-9f62-50bd5f682b77"
+    },
+    "prologue_5": {
+      "file": "./assets/voices/prologue_5.mp3",
+      "characterName": "Ouldeon",
+      "group": "prologue",
+      "hash": "457d106fa684",
+      "bytes": 21549,
+      "sourceId": "3e7d71d7-028c-4b2b-a1f1-b3de1ecdc40e"
+    },
+    "letter_first_night": {
+      "file": "./assets/voices/letter_first_night.mp3",
+      "characterName": "Morwyn",
+      "group": "letters",
+      "hash": "f1b0f4d1fbf3",
+      "bytes": 222957,
+      "sourceId": "0f5f3daf-8539-47d7-8ff9-824cf1414616"
+    },
+    "letter_first_bad_night": {
+      "file": "./assets/voices/letter_first_bad_night.mp3",
+      "characterName": "Morwyn",
+      "group": "letters",
+      "hash": "116ee4d15e9e",
+      "bytes": 177261,
+      "sourceId": "f92971aa-e687-4d4b-b215-2baebb725847"
+    },
+    "letter_first_good_night": {
+      "file": "./assets/voices/letter_first_good_night.mp3",
+      "characterName": "Morwyn",
+      "group": "letters",
+      "hash": "03b9f5b62ac2",
+      "bytes": 61293,
+      "sourceId": "dabe1596-98b6-478e-884b-8b85f4dfb769"
+    },
+    "letter_architecture": {
+      "file": "./assets/voices/letter_architecture.mp3",
+      "characterName": "Morwyn",
+      "group": "letters",
+      "hash": "89d5c905bfac",
+      "bytes": 112941,
+      "sourceId": "8a89a288-8af5-4688-861f-e8697874f58f"
+    },
+    "eryss_n1_dusk": {
+      "file": "./assets/voices/eryss_n1_dusk.mp3",
+      "characterName": "Eryss",
+      "group": "night_1",
+      "hash": "a512c58a60f0",
+      "bytes": 53421,
+      "sourceId": "5f3c2bd0-8b24-49b2-9e63-3553da813ccf"
+    },
+    "eryss_n1_dawn": {
+      "file": "./assets/voices/eryss_n1_dawn.mp3",
+      "characterName": "Eryss",
+      "group": "night_1",
+      "hash": "5fccdc302099",
+      "bytes": 33069,
+      "sourceId": "1395f43a-d4de-42e2-99c4-2256961855af"
+    },
+    "eryss_n1_fallen": {
+      "file": "./assets/voices/eryss_n1_fallen.mp3",
+      "characterName": "Eryss",
+      "group": "night_1",
+      "hash": "5c944e618427",
+      "bytes": 31149,
+      "sourceId": "6214ca30-7969-459d-8b3b-c57edd8cc8f0"
+    },
+    "epilogue_2": {
+      "file": "./assets/voices/epilogue_2.mp3",
+      "characterName": "Eryss",
+      "group": "epilogue",
+      "hash": "c2b0a93d94c5",
+      "bytes": 88749,
+      "sourceId": "8ecc5b5d-8f65-473e-885f-edfea45df9c7"
+    },
+    "epilogue_3": {
+      "file": "./assets/voices/epilogue_3.mp3",
+      "characterName": "Eryss",
+      "group": "epilogue",
+      "hash": "f3fd0e691650",
+      "bytes": 63597,
+      "sourceId": "873986c3-22ec-48e4-8c6d-7f6442c49ba1"
+    },
+    "epilogue_1": {
+      "file": "./assets/voices/epilogue_1.mp3",
+      "characterName": "Ouldeon",
+      "group": "epilogue",
+      "hash": "68186ef94cbc",
+      "bytes": 72045,
+      "sourceId": "07670956-073d-40e6-8360-0f91423e2547"
+    },
+    "epilogue_4": {
+      "file": "./assets/voices/epilogue_4.mp3",
+      "characterName": "Ouldeon",
+      "group": "epilogue",
+      "hash": "86d1a50fb3b2",
+      "bytes": 147501,
+      "sourceId": "00a98746-6221-43fd-80d2-6f430b2c45b0"
+    },
+    "epilogue_5": {
+      "file": "./assets/voices/epilogue_5.mp3",
+      "characterName": "Ouldeon",
+      "group": "epilogue",
+      "hash": "a1cc294f44e2",
+      "bytes": 82029,
+      "sourceId": "6c89cebe-cc11-4045-8780-d1c125c46b3d"
+    },
+    "ouldeon_n1_intro": {
+      "file": "./assets/voices/ouldeon_n1_intro.mp3",
+      "characterName": "Ouldeon",
+      "group": "night_1",
+      "hash": "7f338a0aedd4",
+      "bytes": 100269,
+      "sourceId": "2ae08ab9-e3f5-4f24-b912-33ac870d566b"
+    },
+    "ouldeon_n1_victory": {
+      "file": "./assets/voices/ouldeon_n1_victory.mp3",
+      "characterName": "Ouldeon",
+      "group": "night_1",
+      "hash": "85cf51582502",
+      "bytes": 25965,
+      "sourceId": "3691d4b5-481f-412a-a424-ae2efb644e75"
+    },
+    "ouldeon_n2_intro": {
+      "file": "./assets/voices/ouldeon_n2_intro.mp3",
+      "characterName": "Ouldeon",
+      "group": "night_2",
+      "hash": "1e9e34388bdc",
+      "bytes": 73581,
+      "sourceId": "60e3e9d0-298c-4169-b013-82734258ff7a"
+    },
+    "ouldeon_n2_victory": {
+      "file": "./assets/voices/ouldeon_n2_victory.mp3",
+      "characterName": "Ouldeon",
+      "group": "night_2",
+      "hash": "fc10640ca3bd",
+      "bytes": 23085,
+      "sourceId": "59ef44a3-f7eb-488a-9e0d-aed4b6e402a7"
+    },
+    "eryss_n2_dusk": {
+      "file": "./assets/voices/eryss_n2_dusk.mp3",
+      "characterName": "Eryss",
+      "group": "night_2",
+      "hash": "6dd6844287a7",
+      "bytes": 39021,
+      "sourceId": "ba230a6b-9974-4da9-bdf2-2648fc45a221"
+    },
+    "eryss_n2_dawn": {
+      "file": "./assets/voices/eryss_n2_dawn.mp3",
+      "characterName": "Eryss",
+      "group": "night_2",
+      "hash": "09315d5e0c65",
+      "bytes": 44973,
+      "sourceId": "64a6d495-89bc-474c-8256-15896d835398"
+    },
+    "eryss_n2_fallen": {
+      "file": "./assets/voices/eryss_n2_fallen.mp3",
+      "characterName": "Eryss",
+      "group": "night_2",
+      "hash": "76b788995c57",
+      "bytes": 35565,
+      "sourceId": "672b6f50-fd37-4d44-8651-9bd4312f113c"
+    },
+    "ouldeon_n3_intro": {
+      "file": "./assets/voices/ouldeon_n3_intro.mp3",
+      "characterName": "Ouldeon",
+      "group": "night_3",
+      "hash": "a156645e4493",
+      "bytes": 101421,
+      "sourceId": "7970cb71-0b34-4019-9b9d-9531217fde2d"
+    },
+    "ouldeon_n3_victory": {
+      "file": "./assets/voices/ouldeon_n3_victory.mp3",
+      "characterName": "Ouldeon",
+      "group": "night_3",
+      "hash": "fea78b2e0e36",
+      "bytes": 27885,
+      "sourceId": "9aa449b8-b4cb-4b45-ad1e-96fddc61fb58"
+    },
+    "eryss_n3_dusk": {
+      "file": "./assets/voices/eryss_n3_dusk.mp3",
+      "characterName": "Eryss",
+      "group": "night_3",
+      "hash": "13a7e3dc648e",
+      "bytes": 40749,
+      "sourceId": "0d8a5587-8c7a-4e98-a94b-6c512897ce06"
+    },
+    "eryss_n3_dawn": {
+      "file": "./assets/voices/eryss_n3_dawn.mp3",
+      "characterName": "Eryss",
+      "group": "night_3",
+      "hash": "1993a95d388d",
+      "bytes": 47085,
+      "sourceId": "a7900a9d-31c8-4bef-b24b-6df27e24365d"
+    },
+    "eryss_n3_fallen": {
+      "file": "./assets/voices/eryss_n3_fallen.mp3",
+      "characterName": "Eryss",
+      "group": "night_3",
+      "hash": "65171248ef48",
+      "bytes": 24045,
+      "sourceId": "87162c28-2cf4-4fc2-ba10-6d131ae7778a"
+    },
+    "ouldeon_n4_intro": {
+      "file": "./assets/voices/ouldeon_n4_intro.mp3",
+      "characterName": "Ouldeon",
+      "group": "night_4",
+      "hash": "833679c08fa3",
+      "bytes": 72045,
+      "sourceId": "5aa5a386-ee9a-4c71-b3b2-dc45f6881a3b"
+    },
+    "ouldeon_n4_victory": {
+      "file": "./assets/voices/ouldeon_n4_victory.mp3",
+      "characterName": "Ouldeon",
+      "group": "night_4",
+      "hash": "96ab63ff511c",
+      "bytes": 52653,
+      "sourceId": "09de664f-496a-4473-8599-0073bdb26680"
+    },
+    "eryss_n4_dusk": {
+      "file": "./assets/voices/eryss_n4_dusk.mp3",
+      "characterName": "Eryss",
+      "group": "night_4",
+      "hash": "c88f9f59e2fb",
+      "bytes": 43053,
+      "sourceId": "c031d860-7f39-49cf-89e7-bddc20905ff9"
+    },
+    "eryss_n4_dawn": {
+      "file": "./assets/voices/eryss_n4_dawn.mp3",
+      "characterName": "Eryss",
+      "group": "night_4",
+      "hash": "74a80ad21128",
+      "bytes": 59373,
+      "sourceId": "cb072b76-1131-42df-b7f3-34428b5d6e6c"
+    },
+    "eryss_n4_fallen": {
+      "file": "./assets/voices/eryss_n4_fallen.mp3",
+      "characterName": "Eryss",
+      "group": "night_4",
+      "hash": "89ec204ee6ea",
+      "bytes": 33069,
+      "sourceId": "c9a6d976-3d04-4981-b082-94af36b6959d"
+    },
+    "ouldeon_n5_intro": {
+      "file": "./assets/voices/ouldeon_n5_intro.mp3",
+      "characterName": "Ouldeon",
+      "group": "night_5",
+      "hash": "edb228a0fd4d",
+      "bytes": 77997,
+      "sourceId": "bed9af74-7f6e-4196-a78c-6a15a729dacb"
+    },
+    "eryss_n5_dusk": {
+      "file": "./assets/voices/eryss_n5_dusk.mp3",
+      "characterName": "Eryss",
+      "group": "night_5",
+      "hash": "00cbdc70a2d0",
+      "bytes": 40749,
+      "sourceId": "b5e46fbd-8213-4c19-ae55-c139333a2506"
+    },
+    "eryss_n5_dawn": {
+      "file": "./assets/voices/eryss_n5_dawn.mp3",
+      "characterName": "Eryss",
+      "group": "night_5",
+      "hash": "274261c4b0ed",
+      "bytes": 43053,
+      "sourceId": "1bb9dcff-ddbe-4848-a58f-4f9334d2e90f"
+    },
+    "eryss_n5_fallen": {
+      "file": "./assets/voices/eryss_n5_fallen.mp3",
+      "characterName": "Eryss",
+      "group": "night_5",
+      "hash": "f16a6ce47239",
+      "bytes": 20013,
+      "sourceId": "8533d2a3-f537-4fb0-9e93-120aa02f85b9"
+    },
+    "ouldeon_n6_intro": {
+      "file": "./assets/voices/ouldeon_n6_intro.mp3",
+      "characterName": "Ouldeon",
+      "group": "night_6",
+      "hash": "19578c47d267",
+      "bytes": 67245,
+      "sourceId": "23f3d5a3-bdcf-4859-b8c0-27c0e0e45192"
+    },
+    "ouldeon_n6_victory": {
+      "file": "./assets/voices/ouldeon_n6_victory.mp3",
+      "characterName": "Ouldeon",
+      "group": "night_6",
+      "hash": "974ce6cb2863",
+      "bytes": 47469,
+      "sourceId": "3641460b-4819-4694-85c7-430c99b9a7e9"
+    },
+    "eryss_n6_dusk": {
+      "file": "./assets/voices/eryss_n6_dusk.mp3",
+      "characterName": "Eryss",
+      "group": "night_6",
+      "hash": "faf7cb7baab8",
+      "bytes": 49773,
+      "sourceId": "3ff3f7f7-d14f-42de-a4e4-9805b3ae1bfe"
+    },
+    "eryss_n6_dawn": {
+      "file": "./assets/voices/eryss_n6_dawn.mp3",
+      "characterName": "Eryss",
+      "group": "night_6",
+      "hash": "7c0d4f3d33d4",
+      "bytes": 39021,
+      "sourceId": "e11f4102-b119-4f0e-a435-0322c5246593"
+    },
+    "eryss_n6_fallen": {
+      "file": "./assets/voices/eryss_n6_fallen.mp3",
+      "characterName": "Eryss",
+      "group": "night_6",
+      "hash": "abae49ae3620",
+      "bytes": 19245,
+      "sourceId": "d55a046d-4807-4ccb-94bc-2394b9f57d37"
+    },
+    "ouldeon_n7_intro": {
+      "file": "./assets/voices/ouldeon_n7_intro.mp3",
+      "characterName": "Ouldeon",
+      "group": "night_7",
+      "hash": "7b5e2f9bf8c2",
+      "bytes": 72429,
+      "sourceId": "860d6767-6fd0-4abd-821e-fcc3f2ed3be6"
+    },
+    "ouldeon_n7_victory": {
+      "file": "./assets/voices/ouldeon_n7_victory.mp3",
+      "characterName": "Ouldeon",
+      "group": "night_7",
+      "hash": "570d8304f34c",
+      "bytes": 25581,
+      "sourceId": "09b85a32-0c60-439e-8877-ee5233db1f81"
+    },
+    "eryss_n7_dusk": {
+      "file": "./assets/voices/eryss_n7_dusk.mp3",
+      "characterName": "Eryss",
+      "group": "night_7",
+      "hash": "cd86641ca868",
+      "bytes": 55341,
+      "sourceId": "225d397f-16b2-47db-963e-f24dc68041be"
+    },
+    "eryss_n7_dawn": {
+      "file": "./assets/voices/eryss_n7_dawn.mp3",
+      "characterName": "Eryss",
+      "group": "night_7",
+      "hash": "dec19bcdf12e",
+      "bytes": 46701,
+      "sourceId": "7c29079d-8ac7-4f0d-b405-0030d3f5dac0"
+    },
+    "eryss_n7_fallen": {
+      "file": "./assets/voices/eryss_n7_fallen.mp3",
+      "characterName": "Eryss",
+      "group": "night_7",
+      "hash": "10b09c5e8d4a",
+      "bytes": 27117,
+      "sourceId": "17335dd4-2d0c-496b-9cc1-073027a7d50f"
+    },
+    "ouldeon_n8_intro": {
+      "file": "./assets/voices/ouldeon_n8_intro.mp3",
+      "characterName": "Ouldeon",
+      "group": "night_8",
+      "hash": "55589c37a51a",
+      "bytes": 81261,
+      "sourceId": "6275fdb9-289a-4586-9c17-321c29973fe0"
+    },
+    "eryss_n8_dusk": {
+      "file": "./assets/voices/eryss_n8_dusk.mp3",
+      "characterName": "Eryss",
+      "group": "night_8",
+      "hash": "3c8b1caedbad",
+      "bytes": 57837,
+      "sourceId": "d6271ea8-8042-4492-a1c9-33e36c2ea143"
+    },
+    "eryss_n8_dawn": {
+      "file": "./assets/voices/eryss_n8_dawn.mp3",
+      "characterName": "Eryss",
+      "group": "night_8",
+      "hash": "25337507cb2c",
+      "bytes": 49773,
+      "sourceId": "57a52992-df3e-4c18-b1dd-295f881d80ee"
+    },
+    "eryss_n8_fallen": {
+      "file": "./assets/voices/eryss_n8_fallen.mp3",
+      "characterName": "Eryss",
+      "group": "night_8",
+      "hash": "f7c4b6400cce",
+      "bytes": 12525,
+      "sourceId": "736dbe8c-c8c6-48d5-8949-917f0b68c3ed"
+    },
+    "ouldeon_n9_intro": {
+      "file": "./assets/voices/ouldeon_n9_intro.mp3",
+      "characterName": "Ouldeon",
+      "group": "night_9",
+      "hash": "1bb1dfcb92b5",
+      "bytes": 73197,
+      "sourceId": "dbb8dfce-ca46-4d29-b6c7-90b44d5c5262"
+    },
+    "ouldeon_n9_victory": {
+      "file": "./assets/voices/ouldeon_n9_victory.mp3",
+      "characterName": "Ouldeon",
+      "group": "night_9",
+      "hash": "6a0b3c29ce2b",
+      "bytes": 52269,
+      "sourceId": "bb617ee4-09bb-4279-81f6-424919f8ca9d"
+    },
+    "eryss_n9_dusk": {
+      "file": "./assets/voices/eryss_n9_dusk.mp3",
+      "characterName": "Eryss",
+      "group": "night_9",
+      "hash": "18123c6a42ef",
+      "bytes": 41517,
+      "sourceId": "da7e9d6f-e860-4d88-b0f5-f0d90c8fe7b9"
+    },
+    "eryss_n9_dawn": {
+      "file": "./assets/voices/eryss_n9_dawn.mp3",
+      "characterName": "Eryss",
+      "group": "night_9",
+      "hash": "c509281b4b48",
+      "bytes": 43437,
+      "sourceId": "9006130d-61e3-4ad1-ad80-4f36e5f00cee"
+    },
+    "eryss_n9_fallen": {
+      "file": "./assets/voices/eryss_n9_fallen.mp3",
+      "characterName": "Eryss",
+      "group": "night_9",
+      "hash": "33fcdedb0b5c",
+      "bytes": 29229,
+      "sourceId": "d18ef9a3-f48b-4f8d-aa7d-e7bf0be6bfe5"
+    },
+    "ouldeon_n10_intro": {
+      "file": "./assets/voices/ouldeon_n10_intro.mp3",
+      "characterName": "Ouldeon",
+      "group": "night_10",
+      "hash": "74a09e1fb330",
+      "bytes": 60909,
+      "sourceId": "a00f1bdc-cb1e-4b5f-b307-da8441817019"
+    },
+    "ouldeon_n10_victory": {
+      "file": "./assets/voices/ouldeon_n10_victory.mp3",
+      "characterName": "Ouldeon",
+      "group": "night_10",
+      "hash": "de9e30497c95",
+      "bytes": 38253,
+      "sourceId": "933716a2-137e-4b5e-801c-49c3f32f08c7"
+    },
+    "eryss_n10_dusk": {
+      "file": "./assets/voices/eryss_n10_dusk.mp3",
+      "characterName": "Eryss",
+      "group": "night_10",
+      "hash": "55362fff172c",
+      "bytes": 52269,
+      "sourceId": "113cdb5e-bc4c-4c79-8f7b-eeb724a1ff6c"
+    },
+    "eryss_n10_dawn": {
+      "file": "./assets/voices/eryss_n10_dawn.mp3",
+      "characterName": "Eryss",
+      "group": "night_10",
+      "hash": "4561ad8cabbc",
+      "bytes": 49005,
+      "sourceId": "168e8146-1491-4662-8667-5ef1621d2114"
+    },
+    "eryss_n10_fallen": {
+      "file": "./assets/voices/eryss_n10_fallen.mp3",
+      "characterName": "Eryss",
+      "group": "night_10",
+      "hash": "87a2b4da970e",
+      "bytes": 18861,
+      "sourceId": "db16477a-46d3-4883-b8c8-4f7e9088e237"
+    },
+    "ouldeon_n11_intro": {
+      "file": "./assets/voices/ouldeon_n11_intro.mp3",
+      "characterName": "Ouldeon",
+      "group": "night_11",
+      "hash": "7a51ee53af5a",
+      "bytes": 83949,
+      "sourceId": "b8611834-de17-4e2d-b513-06972463e7b0"
+    },
+    "eryss_n11_dusk": {
+      "file": "./assets/voices/eryss_n11_dusk.mp3",
+      "characterName": "Eryss",
+      "group": "night_11",
+      "hash": "5811a76d2aea",
+      "bytes": 55725,
+      "sourceId": "a42ce72e-c365-4bef-a68b-536730bb4583"
+    },
+    "eryss_n11_dawn": {
+      "file": "./assets/voices/eryss_n11_dawn.mp3",
+      "characterName": "Eryss",
+      "group": "night_11",
+      "hash": "aed1dd11d565",
+      "bytes": 38253,
+      "sourceId": "f20bd255-576f-4985-a0c7-dde65284528c"
+    },
+    "eryss_n11_fallen": {
+      "file": "./assets/voices/eryss_n11_fallen.mp3",
+      "characterName": "Eryss",
+      "group": "night_11",
+      "hash": "eb4aaa8f8dcc",
+      "bytes": 35565,
+      "sourceId": "127d23b6-1543-4a7b-8cf9-592187b9c68d"
+    },
+    "ouldeon_n12_intro": {
+      "file": "./assets/voices/ouldeon_n12_intro.mp3",
+      "characterName": "Ouldeon",
+      "group": "night_12",
+      "hash": "2fa3b7f692f5",
+      "bytes": 74349,
+      "sourceId": "5c8c659c-c856-4998-b5c4-3120bef1bd2c"
+    },
+    "ouldeon_n12_victory": {
+      "file": "./assets/voices/ouldeon_n12_victory.mp3",
+      "characterName": "Ouldeon",
+      "group": "night_12",
+      "hash": "8c73c2035f87",
+      "bytes": 31533,
+      "sourceId": "fc442c97-2f7e-4068-b8a4-bbada15500c2"
+    },
+    "eryss_n12_dusk": {
+      "file": "./assets/voices/eryss_n12_dusk.mp3",
+      "characterName": "Eryss",
+      "group": "night_12",
+      "hash": "43c88a7d02db",
+      "bytes": 35181,
+      "sourceId": "f03b24eb-103a-431c-9e3f-22af255f8631"
+    },
+    "eryss_n12_dawn": {
+      "file": "./assets/voices/eryss_n12_dawn.mp3",
+      "characterName": "Eryss",
+      "group": "night_12",
+      "hash": "726ca0cf92ce",
+      "bytes": 57837,
+      "sourceId": "8ec48876-7347-40c2-b4c8-0501ac43fa4f"
+    },
+    "eryss_n12_fallen": {
+      "file": "./assets/voices/eryss_n12_fallen.mp3",
+      "characterName": "Eryss",
+      "group": "night_12",
+      "hash": "87214b8ba211",
+      "bytes": 24045,
+      "sourceId": "74e2adee-5845-4387-93c3-ae054e546994"
+    },
+    "ouldeon_n13_intro": {
+      "file": "./assets/voices/ouldeon_n13_intro.mp3",
+      "characterName": "Ouldeon",
+      "group": "night_13",
+      "hash": "509be28f20bc",
+      "bytes": 52653,
+      "sourceId": "cd73269e-1601-4c9e-8e2e-ba431c574e75"
+    },
+    "eryss_n13_dusk": {
+      "file": "./assets/voices/eryss_n13_dusk.mp3",
+      "characterName": "Eryss",
+      "group": "night_13",
+      "hash": "c83bf201b03b",
+      "bytes": 49005,
+      "sourceId": "683477e1-b6a8-4c98-83bd-9b58e57092d3"
+    },
+    "eryss_n13_dawn": {
+      "file": "./assets/voices/eryss_n13_dawn.mp3",
+      "characterName": "Eryss",
+      "group": "night_13",
+      "hash": "d1655f092890",
+      "bytes": 46125,
+      "sourceId": "dbb00b52-b041-4e3e-8772-741b4671d419"
+    },
+    "eryss_n13_fallen": {
+      "file": "./assets/voices/eryss_n13_fallen.mp3",
+      "characterName": "Eryss",
+      "group": "night_13",
+      "hash": "db503ed9facc",
+      "bytes": 25581,
+      "sourceId": "a06cf857-6eed-4eb8-a1d5-9c98d9d45591"
+    },
+    "ouldeon_n14_intro": {
+      "file": "./assets/voices/ouldeon_n14_intro.mp3",
+      "characterName": "Ouldeon",
+      "group": "night_14",
+      "hash": "f8b21806aa3e",
+      "bytes": 92781,
+      "sourceId": "828705d0-9bbb-42a6-bcf3-ead79ad7d25e"
+    },
+    "ouldeon_n14_victory": {
+      "file": "./assets/voices/ouldeon_n14_victory.mp3",
+      "characterName": "Ouldeon",
+      "group": "night_14",
+      "hash": "c4a6973bcc48",
+      "bytes": 74733,
+      "sourceId": "5d25fc98-1dde-44a4-8f94-0e50390ca88d"
+    },
+    "eryss_n14_dusk": {
+      "file": "./assets/voices/eryss_n14_dusk.mp3",
+      "characterName": "Eryss",
+      "group": "night_14",
+      "hash": "dacd95a46818",
+      "bytes": 45741,
+      "sourceId": "77a42f69-cf36-4d7a-a675-9219c1ed7de4"
+    },
+    "eryss_n14_dawn": {
+      "file": "./assets/voices/eryss_n14_dawn.mp3",
+      "characterName": "Eryss",
+      "group": "night_14",
+      "hash": "627556262f0d",
+      "bytes": 46701,
+      "sourceId": "b5b921e3-e3e5-42e8-b3aa-1b572947ab36"
+    },
+    "eryss_n14_fallen": {
+      "file": "./assets/voices/eryss_n14_fallen.mp3",
+      "characterName": "Eryss",
+      "group": "night_14",
+      "hash": "b7081acbfc40",
+      "bytes": 20781,
+      "sourceId": "3b000f34-516e-4537-9609-b21f13596f8c"
+    },
+    "ouldeon_n15_intro": {
+      "file": "./assets/voices/ouldeon_n15_intro.mp3",
+      "characterName": "Ouldeon",
+      "group": "night_15",
+      "hash": "1c7c6123ccab",
+      "bytes": 69357,
+      "sourceId": "36e1ac0b-49fb-43eb-add3-634614db17eb"
+    },
+    "ouldeon_n15_victory": {
+      "file": "./assets/voices/ouldeon_n15_victory.mp3",
+      "characterName": "Ouldeon",
+      "group": "night_15",
+      "hash": "bdad37e22597",
+      "bytes": 46509,
+      "sourceId": "96c55d04-1f8e-4e10-ad1e-fc58254300b2"
+    },
+    "eryss_n15_dusk": {
+      "file": "./assets/voices/eryss_n15_dusk.mp3",
+      "characterName": "Eryss",
+      "group": "night_15",
+      "hash": "91ff311a305c",
+      "bytes": 48621,
+      "sourceId": "f602c12b-67c9-4008-b786-2bc158e3c2b4"
+    },
+    "eryss_n15_dawn": {
+      "file": "./assets/voices/eryss_n15_dawn.mp3",
+      "characterName": "Eryss",
+      "group": "night_15",
+      "hash": "ddbbf862caad",
+      "bytes": 32685,
+      "sourceId": "ec1800a9-8f60-47fe-b085-9edc08776f0b"
+    },
+    "eryss_n15_fallen": {
+      "file": "./assets/voices/eryss_n15_fallen.mp3",
+      "characterName": "Eryss",
+      "group": "night_15",
+      "hash": "afbd13e19c86",
+      "bytes": 31917,
+      "sourceId": "ce2d67e2-be99-4b5a-a7f2-cc2069f9a9d9"
+    },
+    "ouldeon_n16_intro": {
+      "file": "./assets/voices/ouldeon_n16_intro.mp3",
+      "characterName": "Ouldeon",
+      "group": "night_16",
+      "hash": "c73b9f0effcb",
+      "bytes": 48621,
+      "sourceId": "fbd39331-bc86-45a7-bb47-62ed378e7c82"
+    },
+    "eryss_n16_dusk": {
+      "file": "./assets/voices/eryss_n16_dusk.mp3",
+      "characterName": "Eryss",
+      "group": "night_16",
+      "hash": "d9d5501e87e4",
+      "bytes": 47085,
+      "sourceId": "448a1614-9fde-440b-85ee-97f4a4c202c7"
+    },
+    "eryss_n16_dawn": {
+      "file": "./assets/voices/eryss_n16_dawn.mp3",
+      "characterName": "Eryss",
+      "group": "night_16",
+      "hash": "158448eff6ff",
+      "bytes": 45741,
+      "sourceId": "f5498578-2a46-465e-9a2c-798b2f6b9bd9"
+    },
+    "eryss_n16_fallen": {
+      "file": "./assets/voices/eryss_n16_fallen.mp3",
+      "characterName": "Eryss",
+      "group": "night_16",
+      "hash": "5f1dc7f87dbe",
+      "bytes": 26349,
+      "sourceId": "c1ae0c7d-7579-4aa2-93be-2e263131cb5c"
+    },
+    "ouldeon_n17_intro": {
+      "file": "./assets/voices/ouldeon_n17_intro.mp3",
+      "characterName": "Ouldeon",
+      "group": "night_17",
+      "hash": "d415e2fd4da5",
+      "bytes": 67629,
+      "sourceId": "c6984b78-bcab-4568-8ba4-290e60420e54"
+    },
+    "eryss_n17_dusk": {
+      "file": "./assets/voices/eryss_n17_dusk.mp3",
+      "characterName": "Eryss",
+      "group": "night_17",
+      "hash": "7641483a0e3d",
+      "bytes": 39405,
+      "sourceId": "b5479e8d-3300-4b3d-a787-964e4d65f655"
+    },
+    "eryss_n17_dawn": {
+      "file": "./assets/voices/eryss_n17_dawn.mp3",
+      "characterName": "Eryss",
+      "group": "night_17",
+      "hash": "5395f96145d0",
+      "bytes": 40749,
+      "sourceId": "eebdd25a-b9d9-40b3-8b8b-d96ce4a9b6ce"
+    },
+    "eryss_n17_fallen": {
+      "file": "./assets/voices/eryss_n17_fallen.mp3",
+      "characterName": "Eryss",
+      "group": "night_17",
+      "hash": "0000276a9b71",
+      "bytes": 18477,
+      "sourceId": "79622e0a-f6d8-4e2f-9b3e-c3149c51ccc2"
+    },
+    "ouldeon_n18_intro": {
+      "file": "./assets/voices/ouldeon_n18_intro.mp3",
+      "characterName": "Ouldeon",
+      "group": "night_18",
+      "hash": "6e509eb99814",
+      "bytes": 79917,
+      "sourceId": "d043798d-f917-40a5-abc8-1a4f5b3af0e2"
+    },
+    "ouldeon_n18_victory": {
+      "file": "./assets/voices/ouldeon_n18_victory.mp3",
+      "characterName": "Ouldeon",
+      "group": "night_18",
+      "hash": "3f60ace247d8",
+      "bytes": 75693,
+      "sourceId": "b4674da0-611a-4814-ba92-28cbdfea5a87"
+    },
+    "eryss_n18_dusk": {
+      "file": "./assets/voices/eryss_n18_dusk.mp3",
+      "characterName": "Eryss",
+      "group": "night_18",
+      "hash": "69bb5e82a8e8",
+      "bytes": 62829,
+      "sourceId": "811c7d36-6ddf-45a4-ae20-ad7f84fc85da"
+    },
+    "eryss_n18_dawn": {
+      "file": "./assets/voices/eryss_n18_dawn.mp3",
+      "characterName": "Eryss",
+      "group": "night_18",
+      "hash": "3a5b0b67de4d",
+      "bytes": 39789,
+      "sourceId": "c8ca4b2d-7905-498b-a684-122a1bdc9d99"
+    },
+    "eryss_n18_fallen": {
+      "file": "./assets/voices/eryss_n18_fallen.mp3",
+      "characterName": "Eryss",
+      "group": "night_18",
+      "hash": "eb577c4ddd27",
+      "bytes": 26733,
+      "sourceId": "addcde7e-85e0-4dca-abe4-97df059a712e"
+    },
+    "ouldeon_win_0": {
+      "file": "./assets/voices/ouldeon_win_0.mp3",
+      "characterName": "Ouldeon",
+      "group": "ouldeon_pool",
+      "hash": "7ed5b4778c70",
+      "bytes": 33069,
+      "sourceId": "9a536692-ce3a-49b1-a333-20baa8f7ffc1"
+    },
+    "ouldeon_win_1": {
+      "file": "./assets/voices/ouldeon_win_1.mp3",
+      "characterName": "Ouldeon",
+      "group": "ouldeon_pool",
+      "hash": "14cfaf619d18",
+      "bytes": 38253,
+      "sourceId": "1b469433-5327-4cff-9366-2c35a0bee7f7"
+    },
+    "ouldeon_win_2": {
+      "file": "./assets/voices/ouldeon_win_2.mp3",
+      "characterName": "Ouldeon",
+      "group": "ouldeon_pool",
+      "hash": "b8e0600d68ae",
+      "bytes": 40749,
+      "sourceId": "4b4df666-1301-4e9f-8d77-f3be9533ea74"
+    },
+    "ouldeon_win_3": {
+      "file": "./assets/voices/ouldeon_win_3.mp3",
+      "characterName": "Ouldeon",
+      "group": "ouldeon_pool",
+      "hash": "b3c97892c7d9",
+      "bytes": 32301,
+      "sourceId": "ed36cd9b-2395-44b0-bd54-ffb167b6d6dc"
+    },
+    "ouldeon_win_4": {
+      "file": "./assets/voices/ouldeon_win_4.mp3",
+      "characterName": "Ouldeon",
+      "group": "ouldeon_pool",
+      "hash": "8f5ffadb7305",
+      "bytes": 34605,
+      "sourceId": "71320590-60be-433d-8c50-9208727c0962"
+    },
+    "ouldeon_win_5": {
+      "file": "./assets/voices/ouldeon_win_5.mp3",
+      "characterName": "Ouldeon",
+      "group": "ouldeon_pool",
+      "hash": "d12968cf2d31",
+      "bytes": 37485,
+      "sourceId": "86091a49-e2d2-44e3-95ce-65028be44df2"
+    },
+    "ouldeon_win_6": {
+      "file": "./assets/voices/ouldeon_win_6.mp3",
+      "characterName": "Ouldeon",
+      "group": "ouldeon_pool",
+      "hash": "c7a7a2c93d1f",
+      "bytes": 41517,
+      "sourceId": "9d5b6d5e-098d-479f-8bf1-38fcde611272"
+    },
+    "ouldeon_win_7": {
+      "file": "./assets/voices/ouldeon_win_7.mp3",
+      "characterName": "Ouldeon",
+      "group": "ouldeon_pool",
+      "hash": "97c4358a9b3c",
+      "bytes": 34989,
+      "sourceId": "51bdd0e6-9862-48f1-828a-758982d88011"
+    },
+    "ouldeon_win_8": {
+      "file": "./assets/voices/ouldeon_win_8.mp3",
+      "characterName": "Ouldeon",
+      "group": "ouldeon_pool",
+      "hash": "cc21b11cd81d",
+      "bytes": 38637,
+      "sourceId": "1825dfe9-85dc-4d5f-b67e-d479392c3b4e"
+    },
+    "ouldeon_win_9": {
+      "file": "./assets/voices/ouldeon_win_9.mp3",
+      "characterName": "Ouldeon",
+      "group": "ouldeon_pool",
+      "hash": "7f01bf0d3ca1",
+      "bytes": 26349,
+      "sourceId": "c5c8b24b-2318-4283-8fb8-01fa338ce762"
+    },
+    "ouldeon_loss_0": {
+      "file": "./assets/voices/ouldeon_loss_0.mp3",
+      "characterName": "Ouldeon",
+      "group": "ouldeon_pool",
+      "hash": "c77f97120909",
+      "bytes": 23661,
+      "sourceId": "03a2b02e-0aa5-4830-b292-21166397801e"
+    },
+    "ouldeon_loss_1": {
+      "file": "./assets/voices/ouldeon_loss_1.mp3",
+      "characterName": "Ouldeon",
+      "group": "ouldeon_pool",
+      "hash": "4ed31e9b93e0",
+      "bytes": 38637,
+      "sourceId": "86c1fd24-7465-49aa-a1ef-e9584981b536"
+    },
+    "ouldeon_loss_2": {
+      "file": "./assets/voices/ouldeon_loss_2.mp3",
+      "characterName": "Ouldeon",
+      "group": "ouldeon_pool",
+      "hash": "c0e0c26b3def",
+      "bytes": 43821,
+      "sourceId": "b1be9120-1a68-4564-9b1e-24b32719a9e4"
+    },
+    "ouldeon_loss_3": {
+      "file": "./assets/voices/ouldeon_loss_3.mp3",
+      "characterName": "Ouldeon",
+      "group": "ouldeon_pool",
+      "hash": "d7267f469e00",
+      "bytes": 33069,
+      "sourceId": "2080c1ae-9a3d-48d6-bfeb-6e338180bd89"
+    },
+    "ouldeon_loss_4": {
+      "file": "./assets/voices/ouldeon_loss_4.mp3",
+      "characterName": "Ouldeon",
+      "group": "ouldeon_pool",
+      "hash": "ad38ba26113f",
+      "bytes": 37101,
+      "sourceId": "0da8aeaf-43ae-4ce6-ad31-1d4e80e544cd"
+    },
+    "ouldeon_loss_5": {
+      "file": "./assets/voices/ouldeon_loss_5.mp3",
+      "characterName": "Ouldeon",
+      "group": "ouldeon_pool",
+      "hash": "7db8f4540a26",
+      "bytes": 20397,
+      "sourceId": "a957590f-6303-4f6d-8d56-caaef1821cfc"
+    },
+    "ouldeon_loss_6": {
+      "file": "./assets/voices/ouldeon_loss_6.mp3",
+      "characterName": "Ouldeon",
+      "group": "ouldeon_pool",
+      "hash": "422675b4de28",
+      "bytes": 40173,
+      "sourceId": "83d423f3-d467-4ded-b298-73ad720a24bf"
+    },
+    "ouldeon_loss_7": {
+      "file": "./assets/voices/ouldeon_loss_7.mp3",
+      "characterName": "Ouldeon",
+      "group": "ouldeon_pool",
+      "hash": "2e12d3321d58",
+      "bytes": 45741,
+      "sourceId": "4e803543-f2c7-44a1-9bc1-3d9acc427b65"
+    },
+    "ouldeon_loss_8": {
+      "file": "./assets/voices/ouldeon_loss_8.mp3",
+      "characterName": "Ouldeon",
+      "group": "ouldeon_pool",
+      "hash": "09a33b822bf0",
+      "bytes": 35565,
+      "sourceId": "6344fb31-e4ff-4da1-bd5a-ce6d8b1a0b60"
+    },
+    "ouldeon_loss_9": {
+      "file": "./assets/voices/ouldeon_loss_9.mp3",
+      "characterName": "Ouldeon",
+      "group": "ouldeon_pool",
+      "hash": "59eec48a66d0",
+      "bytes": 33069,
+      "sourceId": "9c0a327b-62b0-44d1-bfb0-06273a69f4de"
+    },
+    "caller_traveling_bard": {
+      "file": "./assets/voices/caller_traveling_bard.mp3",
+      "characterName": "Simonus",
+      "group": "visitors",
+      "hash": "8811f64edafa",
+      "bytes": 77229,
+      "sourceId": "43c10466-0468-4b84-9200-c85e7569593e"
+    },
+    "eryss_visitor_traveling_bard": {
+      "file": "./assets/voices/eryss_visitor_traveling_bard.mp3",
+      "characterName": "Eryss",
+      "group": "visitors",
+      "hash": "c7e44df0ce9e",
+      "bytes": 46125,
+      "sourceId": "5ad0d7af-b3b9-41e8-ba72-661d3866c3cc"
+    },
+    "caller_wandering_alchemist": {
+      "file": "./assets/voices/caller_wandering_alchemist.mp3",
+      "characterName": "Keeper Gerren",
+      "group": "visitors",
+      "hash": "beb0d1f5ae75",
+      "bytes": 63597,
+      "sourceId": "e574b805-8033-4d19-8f7f-dea7ac7bb462"
+    },
+    "eryss_visitor_wandering_alchemist": {
+      "file": "./assets/voices/eryss_visitor_wandering_alchemist.mp3",
+      "characterName": "Eryss",
+      "group": "visitors",
+      "hash": "9961b3fc7293",
+      "bytes": 41901,
+      "sourceId": "2cd1d1c7-2028-4f1d-9f82-81b2bc6bd6b1"
+    },
+    "caller_smugglers_drop": {
+      "file": "./assets/voices/caller_smugglers_drop.mp3",
+      "characterName": "Fox",
+      "group": "visitors",
+      "hash": "93537a38bd46",
+      "bytes": 52653,
+      "sourceId": "6ef3d8e8-e24b-40db-aaf1-8e6c48448cde"
+    },
+    "eryss_visitor_smugglers_drop": {
+      "file": "./assets/voices/eryss_visitor_smugglers_drop.mp3",
+      "characterName": "Eryss",
+      "group": "visitors",
+      "hash": "9d0c92e0e173",
+      "bytes": 43437,
+      "sourceId": "124dcddb-3b1d-4c21-92a6-71960761e1d7"
+    },
+    "caller_royal_herald": {
+      "file": "./assets/voices/caller_royal_herald.mp3",
+      "characterName": "Ouldeon",
+      "group": "visitors",
+      "hash": "6333b93ca873",
+      "bytes": 57837,
+      "sourceId": "e359921a-4185-4ab5-affd-0095f360ed66"
+    },
+    "eryss_visitor_royal_herald": {
+      "file": "./assets/voices/eryss_visitor_royal_herald.mp3",
+      "characterName": "Eryss",
+      "group": "visitors",
+      "hash": "1e7bcbc20ae7",
+      "bytes": 31149,
+      "sourceId": "5398dc25-0a51-4395-ad01-485b6878249b"
+    },
+    "caller_jesters_gambit": {
+      "file": "./assets/voices/caller_jesters_gambit.mp3",
+      "characterName": "Pike",
+      "group": "visitors",
+      "hash": "5655588fa118",
+      "bytes": 58989,
+      "sourceId": "15a1df10-eee5-4010-9d8c-dcfacda6678f"
+    },
+    "eryss_visitor_jesters_gambit": {
+      "file": "./assets/voices/eryss_visitor_jesters_gambit.mp3",
+      "characterName": "Eryss",
+      "group": "visitors",
+      "hash": "c5159411ebe8",
+      "bytes": 44973,
+      "sourceId": "82e2327e-0ed7-466d-9ed1-1c09da5da5ac"
+    },
+    "caller_hearthfire_surge": {
+      "file": "./assets/voices/caller_hearthfire_surge.mp3",
+      "characterName": "Erwin",
+      "group": "visitors",
+      "hash": "8dd7224b417e",
+      "bytes": 58989,
+      "sourceId": "3ef4c423-59ae-41b0-a80d-982f2aeadfa7"
+    },
+    "eryss_visitor_hearthfire_surge": {
+      "file": "./assets/voices/eryss_visitor_hearthfire_surge.mp3",
+      "characterName": "Eryss",
+      "group": "visitors",
+      "hash": "e26b7f001b5d",
+      "bytes": 58989,
+      "sourceId": "8f655ee2-a7ad-4b77-b991-790e33e537bd"
+    },
+    "caller_cartographer_scout": {
+      "file": "./assets/voices/caller_cartographer_scout.mp3",
+      "characterName": "Gideon",
+      "group": "visitors",
+      "hash": "d777eec8910d",
+      "bytes": 56109,
+      "sourceId": "87e3ed13-12ff-42c0-8cbf-b0ad793ecc53"
+    },
+    "eryss_visitor_cartographer_scout": {
+      "file": "./assets/voices/eryss_visitor_cartographer_scout.mp3",
+      "characterName": "Eryss",
+      "group": "visitors",
+      "hash": "24aba586d3e5",
+      "bytes": 56877,
+      "sourceId": "5d55aa90-7cb3-4656-bfae-e612bc13d925"
+    },
+    "caller_gilded_patron": {
+      "file": "./assets/voices/caller_gilded_patron.mp3",
+      "characterName": "Ouldeon",
+      "group": "visitors",
+      "hash": "c14b6d93742e",
+      "bytes": 70893,
+      "sourceId": "cb9b1452-29b4-49c2-a2fd-1127a0c5e817"
+    },
+    "eryss_visitor_gilded_patron": {
+      "file": "./assets/voices/eryss_visitor_gilded_patron.mp3",
+      "characterName": "Eryss",
+      "group": "visitors",
+      "hash": "d4bf41c51b76",
+      "bytes": 47085,
+      "sourceId": "6c313e58-a1fb-4009-976a-595e1109c705"
+    }
+  },
+  "generatedAt": "2026-12-15T22:06:11.828Z"
+}

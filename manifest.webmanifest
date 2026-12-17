@@ -1,0 +1,32 @@
+{
+  "name": "Solitary Warden — A Tale from Wellon",
+  "short_name": "Solitary Warden",
+  "description": "A cozy vigil of cards in a castle that stands because you do. Hold the ward of Greyveil Castle through six solitaire arts.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#110b07",
+  "theme_color": "#18100a",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    {
+      "src": "./assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./assets/icon-app.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
