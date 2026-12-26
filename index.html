@@ -1,0 +1,1046 @@
+<!DOCTYPE html>
+<html lang="en" data-app-version="0.99.6">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#18100a" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Solitary Warden" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+    <title>Solitary Warden — A Tale from Wellon</title>
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" type="image/png" sizes="192x192" href="./assets/icon-192.png" />
+    <link rel="icon" type="image/svg+xml" href="./assets/icon-app.svg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./assets/icon-192.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=IM+Fell+English+SC&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+      media="print"
+      onload="this.media='all'"
+    />
+    <noscript>
+      <link
+        href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=IM+Fell+English+SC&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+        rel="stylesheet"
+      />
+    </noscript>
+    <link rel="stylesheet" href="./styles.css?v=0.99.6" />
+  </head>
+  <body>
+    <div id="app">
+      <!-- Top Carved Oak & Iron Rail (Chamber always far-left, Options always far-right) -->
+      <header id="top-rail">
+        <div class="rail-section rail-left-nav">
+          <button id="btn-hub" class="brass-btn subtle chamber-nav-btn" aria-label="Return to Warden's Chamber"><span class="btn-ico" data-icon="chamber"></span><span id="btn-hub-label">Chamber</span></button>
+          <div class="encounter-plaque">
+            <div class="plaque-eyebrow">
+              <span class="brand-mark">SOLITARY WARDEN</span>
+              <span class="version-pill js-app-version">v0.99.6</span>
+              <span class="eyebrow-dot">·</span>
+              <span id="round-badge">ACT I · NIGHT 1</span>
+              <button id="variant-tag" type="button" class="variant-tag hidden" title="Tap to view animated rules guide for this solitaire art">TRI-PEAKS</button>
+              <span id="boss-tag" class="boss-tag hidden">WITHER'S PRESSURE</span>
+            </div>
+            <h1 id="encounter-title">The First Watch</h1>
+            <div id="decree-line" class="decree-line hidden"></div>
+          </div>
+          <span id="fun-moves-pill" class="fun-moves-pill hidden" aria-live="polite">Moves: 0</span>
+        </div>
+
+        <div id="ledger-panel" class="rail-section ledger-panel">
+          <div class="ledger-top-row">
+            <div class="tribute-numbers">
+              <span id="ledger-label" class="ledger-label">WARD STRENGTH</span>
+              <span id="score-value" class="score-value">0</span>
+              <span class="score-sep">/</span>
+              <span id="target-value" class="target-value">2,200</span>
+            </div>
+            <div class="mult-and-gold">
+              <div class="mult-pill" id="mult-pill" tabindex="0">
+                <span id="mult-value">1.00×</span>
+                <span id="streak-badge" class="streak-badge hidden"><span class="btn-ico" data-icon="flame"></span><span id="streak-value">0</span></span>
+              </div>
+              <div class="gold-pill" id="gold-pill" tabindex="0">
+                <span class="oil-medallion gold-medallion sm" aria-hidden="true"><img src="./assets/ui-gold-crown.webp" alt="" /></span>
+                <span id="gold-value">4</span>
+              </div>
+            </div>
+          </div>
+          <div class="tribute-bar-track ward-stone-channel">
+            <div id="tribute-bar-fill" class="tribute-bar-fill ward-stone-fill"></div>
+          </div>
+        </div>
+
+        <div id="relic-shelf-wrap" class="rail-section relic-shelf-wrap">
+          <div class="shelf-label">
+            <span>KEEPSAKES <span id="relic-count">0/5</span></span>
+          </div>
+          <div id="relic-shelf" class="relic-shelf"></div>
+        </div>
+
+        <div class="rail-section utility-controls">
+          <button id="btn-hint" class="brass-btn" aria-label="Hint"><span class="btn-ico" data-icon="lantern"></span><span>Hint</span></button>
+          <button id="btn-rewind" class="brass-btn rewind-btn" aria-label="Rewind"><span class="btn-ico" data-icon="rewind"></span><span id="btn-rewind-label">Rewind</span><span id="rewind-badge" class="btn-count-badge" aria-label="Rewinds remaining">1</span></button>
+          <button id="btn-fun-new-deal" class="brass-btn fun-only-btn hidden" aria-label="Deal a New Game"><span class="btn-ico" data-icon="deck"></span><span>New Deal</span></button>
+          <button id="btn-fun-rules" class="brass-btn fun-only-btn hidden" aria-label="How to Play"><span class="btn-ico" data-icon="guide"></span><span>Rules</span></button>
+          <button id="btn-upgrades" class="brass-btn" aria-label="Keepsakes and Marks"><span class="btn-ico" data-icon="powers"></span><span>Keepsakes</span><span id="upgrades-badge" class="btn-count-badge mobile-only-badge" aria-label="Keepsakes carried">0</span></button>
+          <button id="btn-deck" class="brass-btn" aria-label="Deck and Deeds"><span class="btn-ico" data-icon="deck"></span><span>Deck</span></button>
+        </div>
+
+        <div class="rail-section rail-right-nav">
+          <span id="save-indicator" class="save-indicator" tabindex="0">Saved</span>
+          <button id="btn-music" class="brass-btn icon-only" aria-pressed="true" aria-label="Toggle Background Music"><span class="btn-ico" data-icon="music"></span></button>
+          <button id="btn-mute" class="brass-btn icon-only" aria-pressed="false" aria-label="Toggle Sound Effects"><span class="btn-ico" data-icon="soundOn"></span></button>
+          <button id="btn-options" class="brass-btn icon-only options-nav-btn" aria-label="Options"><span class="btn-ico" data-icon="settings"></span><span class="fun-settings-label">Settings</span></button>
+        </div>
+      </header>
+
+      <!-- Main Full-Bleed Tactile Tabletop Canvas -->
+      <main id="board-stage">
+        <canvas id="game-canvas" aria-hidden="true"></canvas>
+        <div id="a11y-card-layer" class="a11y-card-layer" role="region" aria-label="Card table"></div>
+        <div id="a11y-announcer" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
+
+        <!-- Active Rule-Benders Tabletop Ribbon -->
+        <div id="rule-benders-bar" class="rule-benders-bar hidden" aria-label="Active Rule-Bending Powers"></div>
+
+        <!-- Chapter Narrative Scroll Banner (fades gently on deal) -->
+        <div id="chapter-lore-banner" class="chapter-lore-banner hidden" role="status" aria-live="polite"></div>
+
+        <!-- Gentle First-Deal Ease-In Whisper (fades after first 3 moves) -->
+        <div id="first-deal-whisper" class="first-deal-whisper hidden" role="status" aria-live="polite"></div>
+
+        <!-- Toast / Feedback Banner -->
+        <div id="toast-banner" class="toast-banner hidden" role="status" aria-live="polite" aria-atomic="true"></div>
+
+        <!-- Dramatic Top Visitor Arrival Toast (collapses smoothly to lower-left pill after 5.5s) -->
+        <div id="visitor-arrival-toast" class="visitor-arrival-toast hidden" role="status" aria-live="polite"></div>
+
+        <!-- Compact Visual Foul Callout (Imagery-first missed-move alert) -->
+        <div id="foul-callout" class="foul-callout hidden" role="status" aria-live="polite"></div>
+
+        <!-- Bottom Floating Action & Leather Letter Pouch -->
+        <div id="bottom-dock">
+          <div class="dock-left">
+            <button id="btn-fun-undo" type="button" class="wax-btn fun-undo-btn hidden" aria-label="Undo last move" disabled><span class="btn-ico" data-icon="undo"></span><span>Undo</span></button>
+            <button id="btn-mid-event" type="button" class="mid-event-pill hidden" aria-label="Caller at the Window"></button>
+            <div id="mid-buff-pill" class="mid-buff-pill hidden" role="status" aria-live="polite"></div>
+            <div id="star-omen-pill" class="star-omen-pill hidden" role="status" aria-live="polite"></div>
+            <div id="bounty-pill" class="bounty-pill hidden"></div>
+            <button id="btn-slip-draw" type="button" class="slip-draw-btn hidden" title="Draw-3 Agency: Draw 1 single card instead of 3 to shift the deck cycle"></button>
+            <button id="btn-missed-log" type="button" class="missed-log-pill hidden" title="Review missed plays from this vigil"></button>
+            <div id="card-inspector" class="card-inspector hidden"></div>
+            <div id="scroll-target-banner" class="action-banner scroll-banner hidden">
+              <span id="scroll-target-text">Click a card to unseal Letter</span>
+              <button id="btn-cancel-scroll" class="mini-btn">Cancel</button>
+            </div>
+            <div id="stalemate-banner" class="action-banner stalemate-banner hidden">
+              <span>No productive moves remain — unseal a Letter or End Vigil</span>
+              <button id="btn-tally-stalled" class="wax-btn small">Tally Ward</button>
+            </div>
+            <button id="btn-auto-complete" class="wax-btn gold-btn hidden">✦ Clean Clear to Dawn</button>
+            <button id="btn-claim-victory" class="wax-btn hidden" title="Ward Strength reached — bank your Embers &amp; half-marks to strengthen, or clear the full board to advance">⚑ Ward Holds — Bank Spoils →</button>
+            <button id="btn-end-deal" class="brass-btn end-deal-btn" title="End this vigil and check Ward Strength">End Vigil</button>
+          </div>
+
+          <div id="scroll-pouch-wrap" class="dock-right pouch-drawer-wrap">
+            <button
+              id="btn-pouch-drawer-toggle"
+              type="button"
+              class="pouch-drawer-tab"
+              aria-expanded="false"
+              aria-controls="scroll-pouch-satchel"
+              aria-label="Open Letter Pouch"
+              title="Open Letter Pouch"
+            >
+              <span class="pouch-drawer-chevron" aria-hidden="true">‹</span>
+              <span class="btn-ico" data-icon="scroll" aria-hidden="true"></span>
+              <span id="pouch-drawer-count" class="pouch-drawer-count">0</span>
+            </button>
+            <div id="scroll-pouch-satchel" class="belt-pouch-satchel" aria-label="Leather Letter Pouch">
+              <span class="pouch-brass-buckle" aria-hidden="true"></span>
+              <span class="pouch-rivet tl" aria-hidden="true"></span>
+              <span class="pouch-rivet tr" aria-hidden="true"></span>
+              <div class="pouch-header-row">
+                <div class="pouch-label">LETTER POUCH</div>
+                <button
+                  id="btn-pouch-drawer-close"
+                  type="button"
+                  class="pouch-drawer-close"
+                  aria-label="Collapse Letter Pouch"
+                  title="Collapse Letter Pouch"
+                >›</button>
+              </div>
+              <div id="scroll-pouch" class="scroll-pouch"></div>
+            </div>
+          </div>
+        </div>
+      </main>
+
+      <!-- Hover Tooltip Portal -->
+      <div id="tooltip" class="parchment-tooltip hidden"></div>
+
+      <!-- Modal Overlay (Victory, Defeat, Carters at the Gate, Crossroads, Deck Viewer) -->
+      <div id="modal-backdrop" class="modal-backdrop hidden">
+        <div id="modal-card" class="modal-parchment" role="dialog" aria-modal="true" tabindex="-1"></div>
+      </div>
+
+      <!-- Native Accessible Confirmation Dialog -->
+      <dialog id="confirm-dialog" class="parchment-dialog" closedby="any" aria-labelledby="confirm-dialog-title">
+        <div class="modal-header">
+          <div class="modal-eyebrow">NIGHT'S LEDGER</div>
+          <h1 id="confirm-dialog-title">End This Vigil Early?</h1>
+          <p id="confirm-dialog-body" class="modal-subtitle"></p>
+        </div>
+        <form method="dialog" class="modal-actions">
+          <button id="confirm-dialog-cancel" type="submit" value="cancel" class="brass-btn" autofocus>Keep Watch</button>
+          <button id="confirm-dialog-ok" type="submit" value="confirm" class="wax-btn">End Vigil &amp; Tally</button>
+        </form>
+      </dialog>
+
+      <!-- Ward Holds — Spoils Earned Dialog (with "Don't show this again") -->
+      <dialog id="ward-holds-dialog" class="parchment-dialog ward-holds-dialog" closedby="any" aria-labelledby="ward-holds-dialog-title">
+        <div class="modal-header">
+          <div class="modal-eyebrow">THE WARD HOLDS · SPOILS EARNED</div>
+          <h1 id="ward-holds-dialog-title">Enough to Leave with Spoils</h1>
+          <p id="ward-holds-dialog-body" class="modal-subtitle"></p>
+        </div>
+        <div class="ward-holds-explainer">
+          <p><strong>Bank Spoils Now:</strong> Use <em>Ward Holds — Bank Spoils →</em> whenever you wish to keep your earned half-marks and Hearth Embers, buy upgrades from the Carters or Chamber, and re-deal this Night stronger.</p>
+          <p><strong>Advance the Watch:</strong> Keep playing and clear every card on the oak to win this Night and move on to the next.</p>
+        </div>
+        <label class="ward-holds-optout">
+          <input id="ward-holds-dont-show" type="checkbox" />
+          <span>Don't show this again</span>
+        </label>
+        <form method="dialog" class="modal-actions">
+          <button type="submit" value="keep" class="wax-btn" autofocus>Keep Playing →</button>
+        </form>
+      </dialog>
+
+      <!-- Dedicated Card Upgrade Picker Modal (Carters Shop Wax & Ink Box / Smudged Ink Vial) -->
+      <dialog id="casket-picker-dialog" class="parchment-dialog casket-picker-dialog" aria-labelledby="casket-picker-title">
+        <div class="modal-header">
+          <div id="casket-picker-eyebrow" class="modal-eyebrow">CARD UPGRADE</div>
+          <h1 id="casket-picker-title">Choose a Card to Upgrade</h1>
+          <p id="casket-picker-desc" class="modal-subtitle"></p>
+        </div>
+        <div id="casket-picker-cards" class="casket-modal-cards-grid"></div>
+        <div class="modal-actions">
+          <button id="casket-picker-skip" class="brass-btn subtle" type="button">Skip &amp; Refund +2 hm</button>
+        </div>
+      </dialog>
+
+      <!-- Native Accessible Options Dialog (Back Pages of the Warden's Ledger) -->
+      <dialog id="options-dialog" class="parchment-dialog options-dialog" closedby="any" aria-labelledby="options-dialog-title">
+        <div class="modal-header">
+          <div class="modal-eyebrow">WARDEN'S LEDGER · <span class="js-app-version">v0.99.6</span></div>
+          <h1 id="options-dialog-title">Options &amp; Preferences</h1>
+          <p class="modal-subtitle">Tune chamber audio, tactile controls, and motion speed.</p>
+        </div>
+
+        <div class="options-sections">
+          <section class="options-group play-style-group">
+            <h2 class="options-group-title">PLAY STYLE</h2>
+            <div class="play-style-picker" role="radiogroup" aria-label="Choose Play Style">
+              <button id="opt-mode-standard" type="button" class="play-style-card" role="radio" aria-checked="true">
+                <strong>Standard Mode</strong>
+                <span>Full Wellon story, 18-night vigil, Ward Strength, Carters shop &amp; Chamber upgrades.</span>
+              </button>
+              <button id="opt-mode-fun" type="button" class="play-style-card" role="radio" aria-checked="false">
+                <strong>Fun Mode · Simple Solitaire</strong>
+                <span>Relaxed classic solitaire — easy big buttons, tap-to-move, unlimited undo &amp; redraws, all 6 games open.</span>
+              </button>
+            </div>
+            <div class="opt-hint play-style-note">Switching modes never erases your progress — your Standard campaign and Fun Mode game are saved separately.</div>
+          </section>
+
+          <section class="options-group">
+            <h2 class="options-group-title">CHAMBER AUDIO &amp; SONGBOOK</h2>
+            <div class="option-row">
+              <label for="opt-music-enabled">Background Music</label>
+              <input id="opt-music-enabled" type="checkbox" switch checked />
+            </div>
+            <div class="option-row">
+              <label for="opt-music-volume">Music Volume <span id="opt-music-vol-label" class="opt-val">35%</span></label>
+              <input id="opt-music-volume" class="opt-slider" type="range" min="0" max="100" value="35" />
+            </div>
+            <div class="option-row option-row--stack">
+              <label for="opt-track-select">The Warden's Songbook</label>
+              <div class="opt-track-controls opt-jukebox-bar">
+                <select id="opt-track-select" class="opt-select"></select>
+                <button id="opt-track-next" type="button" class="brass-btn icon-only-btn" title="Play next track" aria-label="Play next track"><span class="btn-ico" data-icon="skipNext"></span></button>
+                <button id="opt-open-jukebox" type="button" class="brass-btn"><span class="btn-ico" data-icon="music"></span><span>Songbook</span></button>
+              </div>
+            </div>
+            <div class="option-row">
+              <label for="opt-sfx-enabled">Sound Effects</label>
+              <input id="opt-sfx-enabled" type="checkbox" switch checked />
+            </div>
+            <div class="option-row">
+              <label for="opt-sfx-volume">Sound FX Volume <span id="opt-sfx-vol-label" class="opt-val">85%</span></label>
+              <div class="opt-track-controls">
+                <input id="opt-sfx-volume" class="opt-slider" type="range" min="0" max="100" value="85" />
+                <button id="opt-sfx-test" type="button" class="brass-btn icon-only-btn" title="Test harp chime" aria-label="Test sound effect"><span class="btn-ico" data-icon="soundOn"></span></button>
+              </div>
+            </div>
+            <div class="option-row standard-only-option">
+              <div>
+                <label for="opt-voice-enabled">Character Voice-Overs</label>
+                <div class="opt-hint">Spoken lines for Ouldeon, Eryss, and Morwen's letters (ducks music gently).</div>
+              </div>
+              <input id="opt-voice-enabled" type="checkbox" switch checked />
+            </div>
+            <div class="option-row standard-only-option">
+              <label for="opt-voice-volume">Voice Volume <span id="opt-voice-vol-label" class="opt-val">90%</span></label>
+              <input id="opt-voice-volume" class="opt-slider" type="range" min="0" max="100" value="90" />
+            </div>
+            <div class="option-row">
+              <div>
+                <label for="opt-ambience">Cozy Fireplace Crackle</label>
+                <div class="opt-hint">Soft ambient hearthfire warmth and gentle oak crackles beneath the soundtrack.</div>
+              </div>
+              <input id="opt-ambience" type="checkbox" switch checked />
+            </div>
+            <div class="option-row">
+              <div>
+                <label for="opt-haptics">Mobile Haptic Taps</label>
+                <div class="opt-hint">Subtle tactile vibrations on card snaps, ascends, and fireworks (supported devices).</div>
+              </div>
+              <input id="opt-haptics" type="checkbox" switch checked />
+            </div>
+          </section>
+
+          <section class="options-group">
+            <h2 class="options-group-title">GAMEPLAY &amp; MOTION</h2>
+            <div class="option-row hidden" id="opt-fullscreen-row">
+              <div>
+                <label for="opt-fullscreen">Full Screen</label>
+                <div class="opt-hint">Hide the browser's address bar and tabs while you play. Kindle Fire and other browsers that can't install the game as a full-screen app turn this on when you tap to begin.</div>
+              </div>
+              <input id="opt-fullscreen" type="checkbox" switch />
+            </div>
+            <div class="option-row">
+              <div>
+                <label for="opt-smart-tap">Auto-Play Cards on Tap</label>
+                <div class="opt-hint">Off by default: single-tapping a card only moves it to a Foundation if open; drag to move between stacks. Turn On to auto-play any tapped card to its best spot.</div>
+              </div>
+              <input id="opt-smart-tap" type="checkbox" switch />
+            </div>
+            <div class="option-row standard-only-option">
+              <div>
+                <label for="opt-mistake-coach">Foul Warnings (Missed-Move Alerts)</label>
+                <div class="opt-hint">Sounds a foul horn and visual alert when you pass up an open play, inviting a Rewind.</div>
+              </div>
+              <input id="opt-mistake-coach" type="checkbox" switch checked />
+            </div>
+            <div class="option-row guided-modes-row standard-only-option">
+              <div>
+                <label>Guided Mode (Show Open Moves)</label>
+                <div class="opt-hint">Softly illuminates legal moves on the felt while learning each game. Auto-turns off after your first hand of each variant; toggle anytime!</div>
+              </div>
+              <div class="guided-toggles-grid">
+                <label class="guided-chip-toggle"><input id="opt-guided-klondike" type="checkbox" checked /><span>Klondike</span></label>
+                <label class="guided-chip-toggle"><input id="opt-guided-tripeaks" type="checkbox" checked /><span>Tri-Peaks</span></label>
+                <label class="guided-chip-toggle"><input id="opt-guided-pyramid" type="checkbox" checked /><span>Pyramid</span></label>
+                <label class="guided-chip-toggle"><input id="opt-guided-freecell" type="checkbox" checked /><span>FreeCell</span></label>
+                <label class="guided-chip-toggle"><input id="opt-guided-spider" type="checkbox" checked /><span>Spider</span></label>
+                <label class="guided-chip-toggle"><input id="opt-guided-yukon" type="checkbox" checked /><span>Yukon</span></label>
+              </div>
+            </div>
+            <div class="option-row">
+              <label for="opt-suit-theme">Suit Crest Art (2 Opposing Colors)</label>
+              <select id="opt-suit-theme" class="opt-select">
+                <option value="auto">Match Active Deck (Recommended)</option>
+                <option value="classic">Classic Playing Suits (♠ ♥ ♣ ♦)</option>
+                <option value="medieval">Houses of the Reach (⚔ ❦ ⛨ ☀)</option>
+                <option value="arcane">Ward-Stone Marks (☾ ✦ ☩ ♛)</option>
+              </select>
+            </div>
+            <div class="option-row">
+              <label for="opt-anim-speed">Animation Speed</label>
+              <select id="opt-anim-speed" class="opt-select">
+                <option value="normal">Normal (Cozy)</option>
+                <option value="snappy">Snappy (Fast)</option>
+                <option value="reduced">Reduced Motion</option>
+              </select>
+            </div>
+            <div class="option-row standard-only-option">
+              <div>
+                <label for="opt-unlock-all">Unlock All Vigils &amp; Decks</label>
+                <div class="opt-hint">Bypass Night unlock gates to try Alternate Decks, Stakes &amp; Daily Deal immediately.</div>
+              </div>
+              <input id="opt-unlock-all" type="checkbox" switch />
+            </div>
+            <div class="option-row standard-only-option">
+              <span class="opt-hint">Replay Ouldeon's Prologue, the Finale Epilogue, or the Warden's Chamber Tour.</span>
+              <div class="opt-track-controls">
+                <button id="opt-replay-tutorial" type="button" class="brass-btn"><span class="btn-ico" data-icon="guide"></span><span>Prologue</span></button>
+                <button id="opt-replay-epilogue" type="button" class="brass-btn" disabled title="Complete Night 18 to unlock"><span class="btn-ico" data-icon="crown"></span><span>Epilogue</span></button>
+                <button id="opt-replay-tour" type="button" class="brass-btn"><span class="btn-ico" data-icon="chamber"></span><span>Chamber Tour</span></button>
+              </div>
+            </div>
+            <div class="option-row standard-only-option">
+              <div>
+                <label>Act II · The Three Ridges (Tri-Peaks)</label>
+                <div class="opt-hint">Practice Act II (Night 4) in Tri-Peaks, or view its animated guide.</div>
+              </div>
+              <div class="opt-track-controls showcase-actions">
+                <button id="opt-tripeaks-guide" type="button" class="brass-btn"><span class="btn-ico" data-icon="guide"></span><span>Guide</span></button>
+                <button id="opt-play-tripeaks" type="button" class="wax-btn small">Play Tri-Peaks →</button>
+              </div>
+            </div>
+            <div class="option-row standard-only-option">
+              <div>
+                <label>Act III · The Gallery of Queens (Pyramid)</label>
+                <div class="opt-hint">Practice Act III (Night 7) in Pyramid, or view its animated guide.</div>
+              </div>
+              <div class="opt-track-controls showcase-actions">
+                <button id="opt-pyramid-guide" type="button" class="brass-btn"><span class="btn-ico" data-icon="guide"></span><span>Guide</span></button>
+                <button id="opt-play-pyramid" type="button" class="wax-btn small">Play Pyramid →</button>
+              </div>
+            </div>
+            <div class="option-row standard-only-option">
+              <div>
+                <label>Act IV · The Heart of the Ward (FreeCell)</label>
+                <div class="opt-hint">Practice Act IV (Night 10) in FreeCell, or view its animated guide.</div>
+              </div>
+              <div class="opt-track-controls showcase-actions">
+                <button id="opt-freecell-guide" type="button" class="brass-btn"><span class="btn-ico" data-icon="guide"></span><span>Guide</span></button>
+                <button id="opt-play-freecell" type="button" class="wax-btn small">Play FreeCell →</button>
+              </div>
+            </div>
+            <div class="option-row standard-only-option">
+              <div>
+                <label>Act V · The Grey Web (Spider)</label>
+                <div class="opt-hint">Practice Act V (Night 13) in 52-Card Two-Color Spider, or view its animated guide.</div>
+              </div>
+              <div class="opt-track-controls showcase-actions">
+                <button id="opt-spider-guide" type="button" class="brass-btn"><span class="btn-ico" data-icon="guide"></span><span>Guide</span></button>
+                <button id="opt-play-spider" type="button" class="wax-btn small">Play Spider →</button>
+              </div>
+            </div>
+            <div class="option-row standard-only-option">
+              <div>
+                <label>Act VI · The Long Night (Yukon)</label>
+                <div class="opt-hint">Practice Act VI (Night 16) in Yukon, or view its animated guide.</div>
+              </div>
+              <div class="opt-track-controls showcase-actions">
+                <button id="opt-yukon-guide" type="button" class="brass-btn"><span class="btn-ico" data-icon="guide"></span><span>Guide</span></button>
+                <button id="opt-play-yukon" type="button" class="wax-btn small">Play Yukon →</button>
+              </div>
+            </div>
+          </section>
+
+          <section class="options-group">
+            <h2 class="options-group-title">THE WORLD OF WELLON</h2>
+            <div class="option-row">
+              <div>
+                <label>The Library in the Great Oak</label>
+                <div class="opt-hint">Return to Ouldeon's hollow to browse every Wellon game, chronicle, and ballad.</div>
+              </div>
+              <a href="https://gunderse.github.io/wellon-library/" class="brass-btn library-return-btn">
+                <span class="btn-ico" data-icon="library"></span>
+                <span>Return to Library</span>
+              </a>
+            </div>
+          </section>
+
+          <section class="options-group">
+            <h2 class="options-group-title">SAVE DATA &amp; DEVICE TRANSFER</h2>
+            <div class="option-row option-row--stack save-transfer-row">
+              <div>
+                <label>Continue on Another Device</label>
+                <div class="opt-hint">Export your entire save (Nights, Chamber, Embers, Decks, Letters, Settings &amp; active card table) as a file or copyable code, then import it on your phone, tablet, or computer.</div>
+              </div>
+              <div class="opt-track-controls save-transfer-actions">
+                <button id="opt-export-file" type="button" class="brass-btn">Download Save File</button>
+                <button id="opt-export-code" type="button" class="brass-btn">Copy Save Code</button>
+                <button id="opt-open-import" type="button" class="wax-btn small">Import Save…</button>
+              </div>
+            </div>
+            <div class="option-row factory-reset-row">
+              <div>
+                <label>Start Over From Scratch</label>
+                <div class="opt-hint">Wipes all progress, Chamber furnishings, Embers &amp; saves, then reloads cleanly at the Title Screen for a brand-new vigil.</div>
+              </div>
+              <button id="opt-factory-reset" type="button" class="wax-btn small">Start Over</button>
+            </div>
+            <div class="option-row">
+              <span class="opt-hint">Partial resets (active vigil only or lifetime Deeds only):</span>
+              <div class="opt-track-controls">
+                <button id="opt-reset-run" type="button" class="brass-btn subtle">Clear Saved Vigil</button>
+                <button id="opt-reset-meta" type="button" class="brass-btn subtle">Reset Stats Only</button>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <form method="dialog" class="modal-actions options-footer">
+          <span class="options-ver-stamp">Solitary Warden <strong class="js-app-version">v0.99.6</strong></span>
+          <button type="submit" value="close" class="wax-btn">Done</button>
+        </form>
+      </dialog>
+
+      <!-- Complete Cross-Device Save Export / Import Dialog -->
+      <dialog id="save-transfer-dialog" class="parchment-dialog save-transfer-dialog" closedby="any" aria-labelledby="save-transfer-title">
+        <div class="modal-header">
+          <div id="save-transfer-eyebrow" class="modal-eyebrow">SAVE TRANSFER</div>
+          <h1 id="save-transfer-title">Import Game Save</h1>
+          <p id="save-transfer-subtitle" class="modal-subtitle">Choose a downloaded <code>.json</code> save file or paste a save code from another device.</p>
+        </div>
+        <div class="save-transfer-body">
+          <div id="save-transfer-import-controls" class="save-transfer-import-controls">
+            <div class="save-file-row">
+              <button id="btn-save-choose-file" type="button" class="brass-btn">Choose Backup File (.json)</button>
+              <span id="save-file-name" class="save-file-name">No file selected</span>
+              <input id="save-import-file-input" type="file" accept=".json,application/json,text/plain" class="sr-only" />
+            </div>
+            <label for="save-transfer-textarea" class="save-transfer-label">Or paste your Save Code / JSON backup:</label>
+          </div>
+          <textarea id="save-transfer-textarea" class="save-transfer-textarea" rows="5" spellcheck="false" placeholder="Paste your SW1:... save code or JSON backup here"></textarea>
+          <div id="save-transfer-error" class="save-transfer-error hidden" role="alert"></div>
+          <div id="save-transfer-preview" class="save-transfer-preview hidden" aria-live="polite"></div>
+        </div>
+        <div class="modal-actions save-transfer-footer">
+          <button id="btn-save-transfer-cancel" type="button" class="brass-btn subtle">Close</button>
+          <button id="btn-save-transfer-copy" type="button" class="brass-btn hidden">Copy Code</button>
+          <button id="btn-save-transfer-apply" type="button" class="wax-btn hidden" disabled>Restore Save &amp; Reload</button>
+        </div>
+      </dialog>
+
+      <!-- Native Accessible Animated Variant Tutorial Dialog -->
+      <dialog id="variant-tutorial-dialog" class="parchment-dialog variant-tutorial-dialog" closedby="any" aria-labelledby="variant-tut-title">
+        <div class="vtut-header">
+          <img id="vtut-portrait" class="vtut-portrait" src="./assets/portrait-ouldeon.webp" alt="Ouldeon" />
+          <div class="vtut-head-copy">
+            <div id="vtut-eyebrow" class="modal-eyebrow">ACT II · THE THREE RIDGES · STEP 1 OF 3</div>
+            <h1 id="vtut-title">Watch the Three Ridges</h1>
+            <p id="vtut-subtitle" class="modal-subtitle"></p>
+          </div>
+        </div>
+        <div id="vtut-stage" class="vtut-stage"></div>
+        <div id="vtut-dots" class="tutorial-dots" aria-hidden="true"></div>
+        <div class="modal-actions tutorial-actions vtut-actions">
+          <button id="btn-vtut-skip" type="button" class="brass-btn subtle">Skip Guide</button>
+          <div class="tutorial-nav-right">
+            <button id="btn-vtut-prev" type="button" class="brass-btn">← Back</button>
+            <button id="btn-vtut-next" type="button" class="wax-btn" autofocus>Next →</button>
+          </div>
+        </div>
+      </dialog>
+
+      <!-- Native Accessible Missed Plays Review Dialog -->
+      <dialog id="missed-log-dialog" class="parchment-dialog missed-log-dialog" closedby="any" aria-labelledby="missed-log-title">
+        <div class="modal-header">
+          <div class="modal-eyebrow">VIGIL LEDGER · MISSED OPPORTUNITIES</div>
+          <h1 id="missed-log-title">Missed Plays This Vigil</h1>
+          <p class="modal-subtitle">Review open moves passed up during this night, or watch any turn in Instant Replay.</p>
+        </div>
+        <div id="missed-log-body" class="missed-log-body"></div>
+        <form method="dialog" class="modal-actions">
+          <button type="submit" value="close" class="wax-btn" autofocus>Back to Table</button>
+        </form>
+      </dialog>
+
+      <!-- Native Accessible Mid-Hand Caller at the Window Dialog -->
+      <dialog id="mid-event-dialog" class="parchment-dialog mid-event-dialog" closedby="any" aria-labelledby="mid-event-title">
+        <div class="modal-header mid-event-header">
+          <div id="mid-event-icon" class="mid-event-emblem" aria-hidden="true"></div>
+          <div>
+            <div id="mid-event-eyebrow" class="modal-eyebrow">CALLER AT THE WINDOW</div>
+            <h1 id="mid-event-title">Caller at the Window</h1>
+            <p id="mid-event-prompt" class="modal-subtitle"></p>
+          </div>
+        </div>
+        <div id="mid-event-choices" class="mid-event-choices"></div>
+        <div id="mid-event-reply" class="mid-event-reply hidden"></div>
+        <form method="dialog" id="mid-event-footer" class="modal-actions mid-event-footer">
+          <button type="button" id="mid-event-decline-btn" class="brass-btn subtle">Send Them On</button>
+          <button type="submit" value="later" class="brass-btn">Look at the Table First</button>
+        </form>
+      </dialog>
+
+      <!-- Native Accessible Active Keepsakes & Powers Inspector Dialog -->
+      <dialog id="upgrades-dialog" class="parchment-dialog upgrades-dialog" closedby="any" aria-labelledby="upgrades-dialog-title">
+        <div class="modal-header">
+          <div id="upgrades-dialog-eyebrow" class="modal-eyebrow">ACTIVE LOADOUT · KEEPSAKES &amp; CARD MARKS</div>
+          <h1 id="upgrades-dialog-title">Your Keepsakes &amp; Marks</h1>
+          <p id="upgrades-dialog-subtitle" class="modal-subtitle">Every Keepsake, House Synergy, Boon, and Inked or Sealed Card in your current vigil.</p>
+        </div>
+        <div id="upgrades-dialog-body" class="upgrades-dialog-body"></div>
+        <form method="dialog" class="modal-actions">
+          <button type="submit" value="close" class="wax-btn">Return to Table</button>
+        </form>
+      </dialog>
+
+      <!-- High-Production-Value "Could I Have Held?" Instant Replay Theater -->
+      <dialog id="replay-dialog" class="parchment-dialog replay-dialog" closedby="any" aria-labelledby="replay-dialog-title">
+        <div class="replay-header">
+          <div>
+            <div id="replay-eyebrow" class="modal-eyebrow">NIGHT'S LEDGER · INSTANT REPLAY</div>
+            <h1 id="replay-dialog-title">Could the Ward Have Held?</h1>
+          </div>
+          <div id="replay-verdict-stamp" class="replay-verdict-stamp">ANALYZING VIGIL…</div>
+        </div>
+
+        <div id="replay-summary-strip" class="replay-summary-strip"></div>
+
+        <div class="replay-stage-shell">
+          <div class="replay-stage-hud">
+            <span id="replay-phase-pill" class="replay-phase-pill actual">WHAT YOU DID</span>
+            <span id="replay-turn-counter" class="replay-turn-counter">Turning Point 1 / 1</span>
+          </div>
+          <canvas id="replay-canvas" class="replay-canvas" width="840" height="450"></canvas>
+          <div class="replay-progress-track">
+            <div id="replay-progress-fill" class="replay-progress-fill"></div>
+          </div>
+        </div>
+
+        <div id="replay-comparison" class="replay-comparison"></div>
+
+        <div id="replay-filmstrip" class="replay-filmstrip" aria-label="Turning points timeline"></div>
+
+        <div class="replay-controls-bar">
+          <div class="replay-transport">
+            <button id="btn-replay-prev" type="button" class="brass-btn">⏮ Prev</button>
+            <button id="btn-replay-play" type="button" class="wax-btn small">⏸ Pause</button>
+            <button id="btn-replay-next" type="button" class="brass-btn">Next ⏭</button>
+            <button id="btn-replay-speed" type="button" class="brass-btn subtle">1.0×</button>
+          </div>
+          <div class="replay-footer-actions">
+            <button id="btn-replay-retry-seed" type="button" class="brass-btn">↻ Retry This Seed</button>
+            <button id="btn-replay-close" type="button" class="wax-btn small">Close Recap</button>
+          </div>
+        </div>
+      </dialog>
+
+      <!-- Native Accessible Warden's Songbook Dialog (with Heart Favorites) -->
+      <dialog id="jukebox-dialog" class="parchment-dialog jukebox-dialog" closedby="any" aria-labelledby="jukebox-title">
+        <div class="modal-header jukebox-header">
+          <div class="jukebox-disc" id="jukebox-disc" aria-hidden="true" data-icon="music"></div>
+          <div>
+            <div class="modal-eyebrow">GREYVEIL ARCHIVE · <span id="jukebox-count-badge">30 BALLADS</span></div>
+            <h1 id="jukebox-title">The Warden's Songbook</h1>
+            <p class="modal-subtitle">Tap any ballad to play it. Heart favorites (<span class="jb-inline-heart" data-icon="heart"></span>) to hear them 3× more often, or mark a ballad skipped so it never plays.</p>
+          </div>
+        </div>
+
+        <div class="jukebox-now-card">
+          <div class="jukebox-now-meta">
+            <div id="jukebox-status-pill" class="jukebox-status-pill">READY</div>
+            <div id="jukebox-now-title" class="jukebox-now-title">Cathedral Orbit (Extended)</div>
+            <div id="jukebox-error-line" class="jukebox-error-line hidden"></div>
+          </div>
+          <div class="jukebox-transport">
+            <button id="btn-jb-now-heart" type="button" class="jb-heart-btn jb-now-rate-btn" aria-pressed="false" aria-label="Favorite current ballad" title="Favorite current ballad (3× shuffle weight)"><span class="btn-ico" data-icon="heartEmpty"></span></button>
+            <button id="btn-jb-now-dislike" type="button" class="jb-dislike-btn jb-now-rate-btn" aria-pressed="false" aria-label="Skip and never play current ballad" title="Dislike & skip this ballad (will not play)"><span class="btn-ico" data-icon="dislike"></span></button>
+            <button id="btn-jb-prev" type="button" class="brass-btn icon-only-btn" aria-label="Previous ballad"><span class="btn-ico" data-icon="skipPrev"></span></button>
+            <button id="btn-jb-play" type="button" class="wax-btn small">Play</button>
+            <button id="btn-jb-next" type="button" class="brass-btn icon-only-btn" aria-label="Next ballad"><span class="btn-ico" data-icon="skipNext"></span></button>
+          </div>
+        </div>
+
+        <div class="jukebox-filters" id="jukebox-filters" role="tablist" aria-label="Filter ballads">
+          <button type="button" role="tab" aria-selected="true" tabindex="0" class="jb-tab active" data-jb-filter="all">All Ballads</button>
+          <button type="button" role="tab" aria-selected="false" tabindex="-1" class="jb-tab" data-jb-filter="favorites">Favorites</button>
+          <button type="button" role="tab" aria-selected="false" tabindex="-1" class="jb-tab" data-jb-filter="gameplay">Vigil &amp; Road</button>
+          <button type="button" role="tab" aria-selected="false" tabindex="-1" class="jb-tab" data-jb-filter="celebration">Dawn &amp; Clear</button>
+          <button type="button" role="tab" aria-selected="false" tabindex="-1" class="jb-tab" data-jb-filter="disliked">Skipped</button>
+        </div>
+
+        <div id="jukebox-list" class="jukebox-list"></div>
+
+        <form method="dialog" class="modal-actions">
+          <span class="jukebox-foot-note">Favorites play 3× more often · Skipped ballads never play</span>
+          <button type="submit" value="close" class="wax-btn">Close Songbook</button>
+        </form>
+      </dialog>
+
+      <!-- Native Accessible Warden's Chamber Furnishings Dialog -->
+      <dialog id="chamber-dialog" class="parchment-dialog chamber-dialog" closedby="any" aria-labelledby="chamber-dialog-title">
+        <div class="modal-header chamber-dlg-head">
+          <div class="chamber-dlg-title-block">
+            <div class="modal-eyebrow">GREYVEIL TOWER · <span id="chamber-dlg-rank">BARE TOWER ROOM</span></div>
+            <h1 id="chamber-dialog-title">The Warden's Chamber</h1>
+            <p class="modal-subtitle">Spend Hearth Embers earned from holding the ward to make Eryss's tower chamber her own and empower future nights.</p>
+          </div>
+          <div class="chamber-dlg-embers">
+            <span class="oil-medallion ember-medallion sm" aria-hidden="true"><img src="./assets/ui-ember-medallion.webp" alt="" /></span>
+            <strong id="chamber-dlg-embers-val">0</strong>
+            <small>Embers</small>
+          </div>
+        </div>
+        <div id="hub-chamber-gallery" class="chamber-gallery"></div>
+        <form method="dialog" class="modal-actions">
+          <span id="chamber-level-badge" class="chamber-level-badge">1 / 31 Lit</span>
+          <button type="submit" value="close" class="wax-btn">Return to Chamber</button>
+        </form>
+      </dialog>
+
+      <!-- Native Accessible Warden's Decks Gallery & Ember Unlock Dialog -->
+      <dialog id="decks-dialog" class="parchment-dialog decks-dialog" closedby="any" aria-labelledby="decks-dialog-title">
+        <div class="modal-header chamber-dlg-head">
+          <div class="chamber-dlg-title-block">
+            <div class="modal-eyebrow">GREYVEIL TABLE · NINE PACKS OF WELLON</div>
+            <h1 id="decks-dialog-title">The Warden's Decks</h1>
+            <p class="modal-subtitle">Browse every painted pack, unlock new decks with Hearth Embers or Night milestones, and equip your favorite for upcoming watches.</p>
+          </div>
+          <div class="chamber-dlg-embers">
+            <span class="oil-medallion ember-medallion sm" aria-hidden="true"><img src="./assets/ui-ember-medallion.webp" alt="" /></span>
+            <strong id="decks-dlg-embers-val">0</strong>
+            <small>Embers</small>
+          </div>
+        </div>
+        <div id="hub-decks-gallery" class="decks-gallery-grid"></div>
+        <form method="dialog" class="modal-actions">
+          <span id="decks-unlocked-badge" class="chamber-level-badge">1 / 9 Unlocked</span>
+          <button type="submit" value="close" class="wax-btn">Return to Chamber</button>
+        </form>
+      </dialog>
+
+      <!-- Native Accessible Morwen's Letters Dialog -->
+      <dialog id="letters-dialog" class="parchment-dialog letters-dialog" closedby="any" aria-labelledby="letters-dialog-title">
+        <div class="modal-header">
+          <div class="modal-eyebrow">GREYVEIL DESK · TIED IN LINEN CORD</div>
+          <h1 id="letters-dialog-title">Morwen's Letters</h1>
+          <p class="modal-subtitle">Four notes left by Queen Morwen for the twelfth Warden. Each opens on its night and stays here to reread.</p>
+        </div>
+        <div id="letters-list" class="letters-list"></div>
+        <form method="dialog" class="modal-actions">
+          <span id="letters-count-badge" class="chamber-level-badge">0 / 4 Opened</span>
+          <button type="submit" value="close" class="wax-btn">Return to Chamber</button>
+        </form>
+      </dialog>
+
+      <!-- Native Accessible Gallery of Queens Dialog -->
+      <dialog id="gallery-dialog" class="parchment-dialog gallery-dialog" closedby="any" aria-labelledby="gallery-dialog-title">
+        <div class="modal-header">
+          <div class="modal-eyebrow">ACT III CORRIDOR · TWELVE WARDENS OF GREYVEIL</div>
+          <h1 id="gallery-dialog-title">Gallery of Queens</h1>
+          <p class="modal-subtitle">Eleven queens on the wall and one empty frame. Nights 1 through 11 reveal the earlier wardens in order; the twelfth waits for dawn after Night 18.</p>
+        </div>
+        <div id="gallery-grid" class="gallery-queens-grid"></div>
+        <form method="dialog" class="modal-actions">
+          <span id="gallery-count-badge" class="chamber-level-badge">0 / 12 Revealed</span>
+          <button type="submit" value="close" class="wax-btn">Return to Chamber</button>
+        </form>
+      </dialog>
+
+      <!-- One-Time Parchment Card for Newly Unlocked Morwen Letter -->
+      <dialog id="letter-card-dialog" class="parchment-dialog letter-card-dialog" closedby="any" aria-labelledby="letter-card-title">
+        <div class="letter-card-parchment">
+          <div class="letter-card-seal has-morwen-portrait" aria-hidden="true">
+            <img class="letter-morwen-portrait" src="./assets/portrait-morwen.webp" alt="Queen Morwen" />
+            <img class="letter-wax-mini" src="./assets/ui-wax-crest.webp" alt="" />
+          </div>
+          <div id="letter-card-eyebrow" class="modal-eyebrow">A LETTER FROM QUEEN MORWEN</div>
+          <h1 id="letter-card-title" class="letter-card-title"></h1>
+          <p id="letter-card-body" class="letter-card-body"></p>
+          <form method="dialog" class="modal-actions letter-card-actions">
+            <button id="btn-letter-card-listen" type="button" class="brass-btn hidden" data-voice-id="">Listen</button>
+            <button type="submit" value="done" class="wax-btn" autofocus>Fold &amp; Continue</button>
+          </form>
+        </div>
+      </dialog>
+
+      <!-- Native Accessible Side Vigils & Challenges Dialog -->
+      <dialog id="expeditions-dialog" class="parchment-dialog expeditions-dialog" closedby="any" aria-labelledby="expeditions-title">
+        <div class="modal-header">
+          <div class="modal-eyebrow">SIDE VIGILS &amp; CHALLENGES</div>
+          <h1 id="expeditions-title">Vigils of the Reach</h1>
+          <p class="modal-subtitle">Hold the ward across Nights to unlock alternate Decks, harder Vigils, and Daily Deal.</p>
+        </div>
+        <div id="expeditions-body" class="expeditions-body"></div>
+        <form method="dialog" class="modal-actions">
+          <button type="submit" value="close" class="wax-btn">Back to Chamber</button>
+        </form>
+      </dialog>
+
+      <!-- Living Interactive Warden's Chamber (Greyveil Stone Tower Room) -->
+      <section id="hub-screen" class="hub-screen aaa-chamber-scene hidden" aria-label="Solitary Warden — The Warden's Chamber">
+        <div class="chamber-hearth-flicker" aria-hidden="true"></div>
+        <div class="chamber-window-moonbeam" aria-hidden="true"></div>
+        <div class="chamber-ambient-glow" aria-hidden="true"></div>
+        <!-- Material Furnishing Atmospheric Layers -->
+        <div class="chamber-fx-layer chamber-fx-candelabra" aria-hidden="true"></div>
+        <div class="chamber-fx-layer chamber-fx-brazier" aria-hidden="true"></div>
+        <div class="chamber-fx-layer chamber-fx-tapestry" aria-hidden="true"></div>
+        <div class="chamber-fx-layer chamber-fx-hourglass" aria-hidden="true"></div>
+        <div class="chamber-fx-layer chamber-fx-apothecary" aria-hidden="true"></div>
+        <div class="chamber-fx-layer chamber-fx-lute" aria-hidden="true"></div>
+        <div class="chamber-fx-layer chamber-fx-wardstone" aria-hidden="true"></div>
+        <div id="chamber-living-props" class="chamber-living-props" aria-hidden="true"></div>
+        <div id="chamber-upgrade-burst" class="chamber-upgrade-burst" aria-hidden="true"></div>
+        <div class="chamber-embers-fx" aria-hidden="true">
+          <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+        </div>
+
+        <!-- Interactive Diegetic Furnishings Embedded Directly Inside the Painted Room -->
+        <div id="chamber-room-hotspots" class="chamber-room-hotspots" aria-label="Interactive Chamber Furnishings"></div>
+
+        <!-- Simple, Large-Print Fun Mode Game Picker (shown instead of Warden's Chamber when Fun Mode is active) -->
+        <div id="fun-hub-panel" class="fun-hub-panel hidden" role="region" aria-label="Fun Mode — Choose a Solitaire Game">
+          <div class="fun-hub-card">
+            <header class="fun-hub-header">
+              <div class="fun-hub-brand">
+                <div class="fun-hub-eyebrow">SOLITARY WARDEN · FUN MODE</div>
+                <h1 class="fun-hub-title">Choose a Solitaire Game</h1>
+                <p class="fun-hub-subtitle">Relaxed classic solitaire — tap cards to move them, unlimited Undo, unlimited deck redraws, and no timers or scores to worry about.</p>
+              </div>
+              <div class="fun-hub-header-actions">
+                <button id="btn-fun-switch-standard" type="button" class="brass-btn">Switch to Standard Mode</button>
+                <button id="btn-fun-hub-options" type="button" class="brass-btn"><span class="btn-ico" data-icon="settings"></span><span>Settings</span></button>
+              </div>
+            </header>
+
+            <div id="fun-hub-resume" class="fun-hub-resume hidden">
+              <div class="fun-hub-resume-copy">
+                <span class="fun-hub-resume-tag">GAME IN PROGRESS</span>
+                <strong id="fun-hub-resume-title">Klondike</strong>
+                <span id="fun-hub-resume-meta">12 moves played</span>
+              </div>
+              <button id="btn-fun-resume-play" type="button" class="wax-btn">Continue Playing →</button>
+            </div>
+
+            <div id="fun-games-grid" class="fun-games-grid"></div>
+          </div>
+        </div>
+
+        <div class="aaa-hub-frame chamber-scene-hud">
+          <!-- Minimal Game Corner HUD -->
+          <header class="chamber-corner-top">
+            <div class="chamber-title-sigil aaa-brand-plaque">
+              <span class="chamber-sigil-lantern" aria-hidden="true" data-icon="lantern"></span>
+              <div class="chamber-sigil-copy">
+                <div class="chamber-sigil-row">
+                  <h1 class="chamber-wordmark">SOLITARY WARDEN</h1>
+                  <span class="chamber-ver-tag js-app-version">v0.99.6</span>
+                </div>
+                <div class="chamber-rank-whisper">Greyveil Tower · <span id="chamber-rank-title">BARE TOWER ROOM</span></div>
+              </div>
+            </div>
+
+            <div class="chamber-corner-medallions">
+              <a id="link-hub-library" href="https://gunderse.github.io/wellon-library/" class="chamber-coin-pill library-coin" title="Return to The Library in the Great Oak" aria-label="Return to The Library in the Great Oak">
+                <span class="coin-ico" data-icon="library"></span>
+                <span class="coin-label">Library</span>
+              </a>
+              <button id="btn-hub-jukebox-top" type="button" class="chamber-coin-pill music-coin" title="Open The Warden's Songbook">
+                <span class="coin-ico" data-icon="music"></span>
+                <span class="music-eq-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span id="hub-music-now" class="coin-label">Lute &amp; Hearth</span>
+              </button>
+              <button id="btn-hub-embers" type="button" class="chamber-coin-pill embers-coin" title="Hearth Embers · Furnish the Warden's Chamber">
+                <span class="oil-medallion ember-medallion sm" aria-hidden="true"><img src="./assets/ui-ember-medallion.webp" alt="" /></span>
+                <span id="hub-embers-value" class="coin-value">0</span>
+                <span class="coin-sub">EMBERS</span>
+                <span id="hub-ember-dot" class="upgrade-notify-dot hidden" aria-hidden="true"></span>
+              </button>
+              <button id="btn-hub-options" type="button" class="chamber-coin-btn" aria-label="Options" title="Options">
+                <span data-icon="settings"></span>
+              </button>
+            </div>
+          </header>
+
+          <!-- Subtle Contextual Room Whisper -->
+          <div id="chamber-room-hint" class="chamber-room-hint hidden"></div>
+
+          <!-- In-Chamber Ouldeon Introduction Dialogue (Ouldeon speaks directly to the player; never meets Eryss) -->
+          <div id="chamber-intro-stage" class="chamber-intro-stage hidden" role="dialog" aria-label="Ouldeon — A Tale from Wellon">
+            <div class="chamber-intro-top">
+              <span id="intro-eyebrow" class="chamber-intro-eyebrow">OULDEON · AN OAK HOLLOW</span>
+              <button id="btn-intro-skip" type="button" class="chamber-intro-skip">Skip to First Night →</button>
+            </div>
+            <div id="intro-body" class="chamber-intro-body"></div>
+            <div class="chamber-intro-footer">
+              <div id="intro-dots" class="tutorial-dots" aria-hidden="true"></div>
+              <div class="chamber-intro-nav">
+                <button id="btn-intro-prev" type="button" class="brass-btn">← Back</button>
+                <button id="btn-intro-secondary" type="button" class="brass-btn hidden">Return to the Chamber</button>
+                <button id="btn-intro-next" type="button" class="wax-btn" autofocus>Continue →</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bottom-Center Sculpted Oak Table Altar -->
+          <div class="chamber-floor-dock">
+            <nav class="chamber-corner-nav left" aria-label="Warden's Chamber &amp; Side Vigils">
+              <button id="btn-hub-chamber" type="button" class="chamber-ghost-tab">
+                <span class="ghost-tab-ico" data-icon="chamber"></span>
+                <span class="ghost-tab-copy">
+                  <strong>Chamber</strong>
+                  <small id="hub-chamber-tab-sub">1/31 Lit</small>
+                </span>
+                <span id="hub-chamber-dot" class="upgrade-notify-dot hidden" aria-hidden="true"></span>
+              </button>
+              <button id="btn-hub-letters" type="button" class="chamber-ghost-tab">
+                <span class="ghost-tab-ico" data-icon="scroll"></span>
+                <span class="ghost-tab-copy">
+                  <strong>Letters</strong>
+                  <small id="hub-letters-sub">0/4 Read</small>
+                </span>
+              </button>
+              <button id="btn-hub-expeditions" type="button" class="chamber-ghost-tab">
+                <span class="ghost-tab-ico" data-icon="compass"></span>
+                <span class="ghost-tab-copy">
+                  <strong>Vigils</strong>
+                  <small id="hub-expeditions-sub">Unlocks Night 2</small>
+                </span>
+              </button>
+            </nav>
+
+            <!-- Diegetic Floating Chapter Altar Over Eryss's Oak Table -->
+            <div class="table-charter-scroll chamber-altar">
+              <div class="altar-constellation-row">
+                <span id="hub-act-badge" class="altar-act-eyebrow">ACT I · THE VIGIL BEGINS</span>
+                <span class="altar-sep" aria-hidden="true">·</span>
+                <span id="hub-chapter-count" class="altar-chapter-num">Night 1</span>
+              </div>
+
+              <!-- 6-Act Ward Progress Constellation -->
+              <div id="hub-chapter-track" class="chapter-lantern-track altar-lanterns" aria-label="Greyveil Ward Progress"></div>
+
+              <h2 id="hub-chapter-title" class="altar-chapter-title">The First Watch</h2>
+              <p id="hub-chapter-lore" class="altar-chapter-whisper"></p>
+
+              <!-- Inline Active Progress Whisper -->
+              <div id="hub-resume-card" class="altar-progress-strip hidden">
+                <span id="hub-resume-eyebrow" class="altar-prog-tag">IN PROGRESS</span>
+                <span id="hub-resume-title" class="sr-only">Night 1</span>
+                <span id="hub-resume-meta" class="altar-prog-meta">Ward 0 / 2,200</span>
+                <button id="btn-hub-restart-campaign" type="button" class="altar-fresh-link" title="Deal a fresh shuffle">Fresh Shuffle</button>
+              </div>
+
+              <!-- Sculpted Crimson Wax-Seal Primary Play Medallion -->
+              <div class="altar-cta-row">
+                <button id="btn-hub-play-campaign" type="button" class="altar-seal-cta">
+                  <span class="aaa-play-shine" aria-hidden="true"></span>
+                  <span class="altar-wax-medallion" aria-hidden="true"><img src="./assets/ui-wax-crest.webp" alt="" /></span>
+                  <span class="altar-seal-copy">
+                    <strong id="hub-play-cta-title">BEGIN NIGHT I</strong>
+                    <small id="hub-play-cta-sub">The Road Deck · 2,200 Ward Strength</small>
+                  </span>
+                </button>
+              </div>
+
+              <div id="hub-stats-strip" class="altar-stats-whisper"></div>
+            </div>
+
+            <nav class="chamber-corner-nav right" aria-label="Decks, Gallery &amp; Warden's Deeds">
+              <button id="btn-hub-decks" type="button" class="chamber-ghost-tab">
+                <span class="ghost-tab-ico" data-icon="deck"></span>
+                <span class="ghost-tab-copy">
+                  <strong>Decks</strong>
+                  <small id="hub-decks-sub">1/9 Packs</small>
+                </span>
+                <span id="hub-decks-dot" class="upgrade-notify-dot hidden" aria-hidden="true"></span>
+              </button>
+              <button id="btn-hub-gallery" type="button" class="chamber-ghost-tab">
+                <span class="ghost-tab-ico" data-icon="crown"></span>
+                <span class="ghost-tab-copy">
+                  <strong>Gallery</strong>
+                  <small id="hub-gallery-sub">0/12 Queens</small>
+                </span>
+              </button>
+              <button id="btn-hub-deeds" type="button" class="chamber-ghost-tab">
+                <span class="ghost-tab-ico" data-icon="guide"></span>
+                <span class="ghost-tab-copy">
+                  <strong>Ledger</strong>
+                  <small id="hub-deeds-sub">0/14 Deeds</small>
+                </span>
+              </button>
+            </nav>
+          </div>
+        </div>
+      </section>
+
+      <!-- Guided Post-Night-1 Warden's Chamber Tour Overlay (Ouldeon narrating) -->
+      <aside id="chamber-tour-overlay" class="chamber-tour-overlay hidden" role="region" aria-label="Warden's Chamber Tour">
+        <div class="tour-card">
+          <img class="tour-portrait" src="./assets/portrait-ouldeon.webp" alt="Ouldeon" />
+          <div class="tour-copy">
+            <div class="tour-eyebrow-row">
+              <div id="tour-eyebrow" class="modal-eyebrow">OULDEON · STEP 1 OF 4</div>
+              <button id="btn-tour-listen" type="button" class="voice-replay-btn hidden" data-voice-id="" aria-label="Listen to Ouldeon">
+                <span class="voice-btn-ico" data-icon="soundOn"></span>
+                <span>Listen</span>
+              </button>
+            </div>
+            <h2 id="tour-title">The Warden's Chamber</h2>
+            <div id="tour-embers-pill" class="tour-embers-pill hidden"></div>
+            <p id="tour-text"></p>
+            <div class="tour-actions">
+              <button id="btn-tour-skip" type="button" class="brass-btn subtle">Skip</button>
+              <div class="tour-nav-right">
+                <button id="btn-tour-prev" type="button" class="brass-btn">← Back</button>
+                <button id="btn-tour-next" type="button" class="wax-btn small">Next →</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Wellon Series Title Splash Screen (matching The Roads of Wellon branding) -->
+      <div id="splash-screen" class="splash-screen wellon-series-splash" role="dialog" aria-modal="true" aria-label="Solitary Warden — A Tale from Wellon">
+        <div class="splash-embers" aria-hidden="true">
+          <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+        </div>
+        <div class="splash-inner wellon-splash-inner">
+          <h1 class="splash-title wellon-series-title">
+            <span class="wst-line">Solitary</span>
+            <span class="wst-line">Warden</span>
+          </h1>
+          <div class="wellon-subtitle-row">
+            <span class="wellon-rule left" aria-hidden="true"></span>
+            <span class="splash-subtitle wellon-series-subtitle">A TALE FROM WELLON</span>
+            <span class="wellon-rule right" aria-hidden="true"></span>
+          </div>
+          <p class="wellon-splash-epigraph">
+            “There is a castle. There is a woman who cannot leave it. This is not a tragedy. It is a job.”
+            <span class="epigraph-attr">· Ouldeon</span>
+          </p>
+          <div id="splash-loader" class="splash-loader">
+            <div class="splash-bar-track">
+              <div id="splash-bar-fill" class="splash-bar-fill"></div>
+            </div>
+            <div id="splash-prompt" class="splash-prompt">Lighting the vigil candle…</div>
+          </div>
+          <div id="splash-cta-wrap" class="splash-cta-wrap hidden">
+            <div class="splash-mode-choices" role="group" aria-label="Choose how to play">
+              <button id="btn-splash-enter" type="button" class="splash-enter-btn wellon-tap-btn splash-mode-btn splash-mode-standard">
+                <span id="splash-enter-label" class="splash-mode-title">STANDARD MODE</span>
+                <span class="splash-mode-desc">Full Wellon story, 18 nights &amp; Chamber upgrades</span>
+              </button>
+              <button id="btn-splash-fun" type="button" class="splash-enter-btn wellon-tap-btn splash-mode-btn splash-mode-fun">
+                <span id="splash-fun-label" class="splash-mode-title">FUN MODE</span>
+                <span class="splash-mode-desc">Simple, relaxed solitaire · Easy controls &amp; all 6 games</span>
+              </button>
+            </div>
+            <div class="splash-mode-hint">You can switch between Standard and Fun Mode anytime in Settings.</div>
+          </div>
+          <div class="splash-version wellon-ver-footer">
+            <a href="https://gunderse.github.io/wellon-library/" class="splash-library-link">← Great Oak Library</a>
+            <span class="splash-ver-sep" aria-hidden="true">·</span>
+            <span class="js-app-version">v0.99.6</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Calm Service Worker Update Prompt (replaces forced controllerchange reload) -->
+      <div id="sw-update-banner" class="sw-update-banner hidden" role="status" aria-live="polite">
+        <span class="sw-update-text">A new version is ready. Reload?</span>
+        <div class="sw-update-actions">
+          <button id="btn-sw-reload" type="button" class="wax-btn small">Reload</button>
+          <button id="btn-sw-dismiss" type="button" class="brass-btn small">Later</button>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="./src/main.js?v=0.99.6"></script>
+  </body>
+</html>

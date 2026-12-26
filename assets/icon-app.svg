@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="sky" cx="50%" cy="34%" r="72%">
+      <stop offset="0%" stop-color="#3a434c"/>
+      <stop offset="55%" stop-color="#22262b"/>
+      <stop offset="100%" stop-color="#131416"/>
+    </radialGradient>
+    <linearGradient id="stone" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5c5750"/>
+      <stop offset="50%" stop-color="#3c3935"/>
+      <stop offset="100%" stop-color="#22201e"/>
+    </linearGradient>
+    <radialGradient id="winGlow" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#fff4c4"/>
+      <stop offset="55%" stop-color="#e9a944"/>
+      <stop offset="100%" stop-color="#e9a944" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="wardGlow" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#b6e2ff"/>
+      <stop offset="50%" stop-color="#4e8ac4"/>
+      <stop offset="100%" stop-color="#4e8ac4" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <!-- Solid opaque slate-night ground (iOS & Android maskable safe) -->
+  <rect width="512" height="512" fill="url(#sky)"/>
+  <!-- Subtle antique iron border -->
+  <rect x="24" y="24" width="464" height="464" rx="76" fill="none" stroke="#c8a86b" stroke-opacity="0.34" stroke-width="6"/>
+  <!-- Misty crag hill silhouette -->
+  <path d="M0 416 Q115 352 256 368 Q390 384 512 346 L512 512 L0 512 Z" fill="#18191b"/>
+  <!-- Greyveil Watchtower -->
+  <g fill="url(#stone)" stroke="#171513" stroke-width="4" stroke-linejoin="round">
+    <!-- Battlements -->
+    <path d="M168 122 L202 122 L202 146 L236 146 L236 122 L276 122 L276 146 L310 146 L310 122 L344 122 L344 176 L168 176 Z"/>
+    <!-- Tower Keep -->
+    <path d="M184 176 L328 176 L342 396 L170 396 Z"/>
+    <!-- Flanking curtain walls -->
+    <path d="M98 282 L176 282 L172 396 L92 396 Z"/>
+    <path d="M336 282 L414 282 L420 396 L340 396 Z"/>
+  </g>
+  <!-- Single warm lit high tower window (Eryss's chamber) -->
+  <circle cx="256" cy="232" r="44" fill="url(#winGlow)" opacity="0.62"/>
+  <path d="M242 254 L242 224 Q256 204 270 224 L270 254 Z" fill="#f7cf73" stroke="#2d1e0d" stroke-width="3"/>
+  <!-- Faint pale blue ward-stone glint at the gate arch -->
+  <circle cx="256" cy="348" r="52" fill="url(#wardGlow)" opacity="0.58"/>
+  <path d="M228 396 L228 344 Q256 312 284 344 L284 396 Z" fill="#17202a" stroke="#5b7c9c" stroke-width="3"/>
+  <polygon points="256,332 269,352 256,374 243,352" fill="#8cc6f2" stroke="#dceeff" stroke-width="2"/>
+</svg>
